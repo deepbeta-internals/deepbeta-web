@@ -1053,6 +1053,8 @@ a.ep-p:hover { text-decoration: underline; }
 .founder { padding: 26px 26px 24px; background: var(--ink-2); border: 1px solid var(--line); }
 .founder-name { margin: 18px 0 14px; font-size: 17px; line-height: 1.5; }
 .founder-name b { display: block; margin-bottom: 4px; font: 700 clamp(24px, 2.4vw, 32px)/1.1 var(--display); letter-spacing: -0.02em; }
+/* the Latin spelling under a name set in Cyrillic or Hangul (the mn and ko pages) */
+.founder-name b small { display: block; margin: 8px 0 6px; font: 500 12px/1 var(--mono); letter-spacing: 0.08em; color: var(--mute); }
 .links { list-style: none; padding: 0; margin: 18px 0 0; border-top: 1px solid var(--line); }
 .links li { border-bottom: 1px solid var(--line); }
 .links a { display: block; padding: 11px 0; font: 12.5px var(--mono); color: var(--mute); transition: color 0.2s; }
@@ -1077,11 +1079,19 @@ a.ep-p:hover { text-decoration: underline; }
   display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1px;
   background: var(--line); border: 1px solid var(--line);
 }
-.collab-card { display: flex; gap: 18px; align-items: flex-start; background: var(--ink); padding: 26px 24px; }
-.badge {
-  flex: none; display: grid; place-items: center; width: 54px; height: 54px; border-radius: 50%;
-  border: 1px solid var(--line-2); font: 700 11px/1 var(--mono); letter-spacing: 0.04em; color: var(--mute);
+.collab-card { display: flex; gap: 20px; align-items: flex-start; background: var(--ink); padding: 26px 24px; }
+/* a former collaborator's mark, centred in a fixed tile so marks of any shape line up. Marks are
+   the dark-background versions (logo/collab/); one with its own ground fills the tile (.is-fill);
+   a firm with no mark on file shows its initials (.is-text) */
+.collab-logo {
+  flex: none; display: flex; align-items: center; justify-content: center; width: 128px; height: 76px;
+  padding: 10px; background: var(--ink-2); border: 1px solid var(--line); overflow: hidden;
 }
+/* each mark's width and height attributes set its size in the tile; it only shrinks to fit */
+.collab-logo img { display: block; max-width: 100%; height: auto; }
+.collab-logo.is-fill { padding: 0; background: #363f46; } /* the Deerfield Green tile's own ground */
+.collab-logo.is-fill img { width: auto; height: 100%; max-width: none; }
+.collab-logo.is-text { font: 700 15px/1 var(--display); letter-spacing: 0.06em; color: var(--mute); }
 .collab-card h4 { font: 700 19px/1.2 var(--display); letter-spacing: -0.02em; }
 .collab-loc { display: block; margin: 5px 0 10px; font: 500 10.5px/1 var(--mono); letter-spacing: 0.14em; text-transform: uppercase; color: var(--mute-2); }
 .collab-card p { color: var(--mute); font-size: 14px; line-height: 1.55; }
@@ -1275,6 +1285,8 @@ a.ep-p:hover { text-decoration: underline; }
   .foot-mail { padding: 8px 0; }
   .foot-mail + .foot-mail { margin-top: 0; }
   .collab-card a { margin-top: 2px; padding: 8px 0; }
+  .collab-card { flex-direction: column; gap: 14px; }
+  .collab-logo { width: 116px; height: 68px; }
   a.ep-p { display: inline-block; padding: 4px 0; }
   .ep-g summary { padding-block: 15px; }
   /* 16px stops iOS zooming the page when a field takes focus */

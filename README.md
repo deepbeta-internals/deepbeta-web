@@ -75,6 +75,20 @@ Each page is told as numbered chapters. A chapter is a `<section data-chapter="N
   sentence that names nobody. Never blur a real logo with CSS: the page source would still name the firm. A practice with
   no client yet says so (`.practice-case.is-open`). The Mongolian page swaps in the Cyrillic logo
   through the `case.tbc.logo` string.
+- **Founder's former collaborations** (`#partners`, inside `#founder`). Personal engagements of the
+  founder before DeepBeta, never partnerships of the firm, and the caption says so. Each
+  `.collab-card` starts with a `.collab-logo` tile: the mark centred on a dark tile, sized by its
+  `width`/`height` attributes, with `alt=""` because the name is set right beside it. Originals
+  are kept in `partner/founder-collaboration/`; the web versions in `logo/collab/` are made for
+  the dark page (Anna's slate "ANNA" set in paper, orange kept; Upwork's black mark in paper on
+  transparent). A mark with its own ground fills the tile (`.is-fill`, Deerfield Green); a firm
+  with no mark on file shows its initials (`.is-text`, EIP Holding). Names as the firms use them:
+  Anna Asset Management (Oslo), which manages Anna Fund. Upwork is listed as the platform where
+  the founder built a global reputation. Locations are translated (`partners.loc.*`); firm names
+  stay in Latin script.
+- **The founder's name** is "Nyam-Ochir Bold" in English, "Болдын Ням-Очир" in Mongolian
+  (patronymic first) and "냠오치르 볼드" in Korean, with the Latin spelling as a `<small>` line
+  under the name on those two pages (`founder.p`, `about.f3.v`).
 - **The green full stop.** The wordmark is "DeepBeta." with a green dot, so every headline closes
   with `<span class="pt">.</span>`. Keep it on new headlines, in all three languages.
 - **Type.** Inter Tight for headlines, Inter for text, JetBrains Mono only for evidence
