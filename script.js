@@ -120,6 +120,7 @@
     WTI:    { color: '#199e70', name: 'WTI crude',  kind: 'CFD' },
     BTCUSD: { color: '#d95926', name: 'Bitcoin',    kind: 'crypto' },
     ETHUSD: { color: '#9085e9', name: 'Ether',      kind: 'crypto' },
+    EURUSD: { color: '#d55181', name: 'Euro / dollar', kind: 'FX' }, // one ticket, 11 Nov 2026; its P&L is in the book's totals
   };
   const COL = { eq: '#e3b341', bal: '#a59f8d', dd: '#e66767', long: '#3987e5', short: '#e66767', surface: '#111110' };
   const RES_S = { '1h': 3600, '4h': 14400, '1d': 86400 };
@@ -143,7 +144,7 @@
   const ordinal = n => { const s = ['th', 'st', 'nd', 'rd'], v = n % 100; return s[(v - 20) % 10] || s[v] || s[0]; };
   const pctile = v => {
     const r = Math.abs(v - Math.round(v)) < 0.05 ? String(Math.round(v)) : Math.min(v, 99.9).toFixed(1);
-    return r + ordinal(Math.floor(+r));
+    return r + (r.includes('.') ? 'th' : ordinal(+r));
   };
   const two = n => String(n).padStart(2, '0');
   const dayLabel = t => { const d = new Date(t * 1000); return `${d.getUTCDate()} ${MON[d.getUTCMonth()]} '${String(d.getUTCFullYear()).slice(2)}`; };
@@ -212,7 +213,8 @@
 
     /* -- static parts -- */
     const noteHtml = b => {
-      const c = b.config || {}, lev = c.leverage || {}, syms = state.assets.map(a => a.symbol);
+      const c = b.config || {}, lev = c.leverage || {}, ended = c.symbol_end || {},
+            all = state.assets.map(a => a.symbol), syms = all.filter(s => !ended[s]);
       const levOf = kind => [...new Set(syms.filter(s => ASSETS[s].kind === kind).map(s => lev[s]).filter(isNum))]
         .map(v => Math.round(v) + '×').join(' / ');
       const hz = (c.families || []).map(f => String(f).replace(/^focus_/, '')).join(' · ');
@@ -220,6 +222,7 @@
       return [
         `Deployed <b>${esc(b.deployed_at || c.start || '')}</b> (book replayed from the frozen models up to the first live run, then journalled live)`,
         `<b>${esc(syms.join(' · '))}</b>${hz ? ` on <b>${esc(hz)}</b> horizons` : ''}`,
+        ...all.filter(s => ended[s]).map(s => `<b>${esc(s)}</b> only until ${esc(dayLabel(Date.parse(String(ended[s]).replace(' ', 'T') + 'Z') / 1000))}`),
         rs === rw ? `risk <b>${esc(rs)}%</b> of balance at the stop on every trade`
                   : `risk <b>${esc(rs)}%</b> of balance at the stop on very strong calls, <b>${esc(rw)}%</b> on strong`,
         `SL <b>${esc(c.sl_atr)}×ATR</b> · TP <b>${esc(c.tp_atr)}×ATR</b>`,
@@ -317,7 +320,7 @@
             <svg class="ar-spark" viewBox="0 0 100 26" preserveAspectRatio="none" aria-hidden="true">
               <line x1="0" x2="100" y1="${sp.zero}" y2="${sp.zero}"/><path d="${sp.d}"/>
             </svg>
-            <div class="ar-stats"><b>${esc(a.n ?? '—')}</b> trades · win <b>${isNum(a.win_rate) ? Math.round(a.win_rate * 100) + '%' : '—'}</b><br>
+            <div class="ar-stats"><b>${esc(a.n ?? '—')}</b> ${a.n === 1 ? 'trade' : 'trades'} · win <b>${isNum(a.win_rate) ? Math.round(a.win_rate * 100) + '%' : '—'}</b><br>
               PF <b>${isNum(a.profit_factor) ? a.profit_factor.toFixed(2) : '—'}</b> · avg R <b>${isNum(a.avg_r) ? fixed(a.avg_r, 2) : '—'}</b></div>
           </div>
         </li>`;

@@ -35,7 +35,7 @@ KPI_TRADES = ('n', 'n_closed', 'n_open', 'pnl', 'pnl_realized', 'pnl_open', 'win
 ASSET_KEYS = ('n', 'n_closed', 'n_open', 'pnl', 'pnl_realized', 'pnl_open', 'win_rate', 'profit_factor',
               'avg_r', 'best', 'worst')
 COINFLIP_KEYS = ('n_sims', 'actual', 'mean', 'p05', 'p50', 'p95', 'percentile', 'p_value', 'all_flipped')
-CONFIG_KEYS = ('start', 'initial_equity', 'symbols', 'families', 'risk_pct_strong', 'risk_pct_weak',
+CONFIG_KEYS = ('start', 'initial_equity', 'symbols', 'symbol_end', 'families', 'risk_pct_strong', 'risk_pct_weak',
                'sl_atr', 'tp_atr', 'leverage', 'leverage_mode', 'margin_model', 'max_total_margin_pct')
 
 

@@ -119,9 +119,9 @@
             <p data-i18n="ladder.3.p">Two accounts trading unattended since 16 Oct 2026.</p>
           </li>
           <li class="pf-step is-locked" data-rv style="--d:3">
-            <span class="step">04<svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><path d="M4.5 7V5a3.5 3.5 0 0 1 7 0v2M3 7h10v7H3z" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></span>
+            <span class="step">04</span>
             <h3 data-i18n="ladder.4.h">Live account</h3>
-            <p data-i18n="ladder.4.p">Only on an explicit, per-trade command. Four independent locks keep the robot away from real money.</p>
+            <p data-i18n="ladder.4.p">Three real-money IG accounts have traded unattended since 11 Nov 2026, inside fixed risk budgets. A client’s account goes live only on the client’s explicit command.</p>
           </li>
         </ol>
         <p class="aside-note" data-rv data-i18n="ladder.note">Real money comes last: every model climbs these four steps.</p>
@@ -135,7 +135,7 @@
             <li data-rv>
               <span class="fact-v">1%</span>
               <h4 data-i18n="check.1.h">Risk comes first</h4>
-              <p data-i18n="check.1.p">Every position is sized so that hitting its stop costs about 1% of the account, and the target is twice the stop. Stops are not guaranteed, so a price gap can cost more.</p>
+              <p data-i18n="check.1.p">Every position is sized so that hitting its stop costs about 1% of the account or less, and the target is at least twice the stop. Stops are not guaranteed, so a price gap can cost more.</p>
             </li>
             <li data-rv>
               <span class="fact-v">63</span>
@@ -154,43 +154,43 @@
         <div id="evidence" class="block">
           <header class="block-head">
             <h3 class="subtitle" data-rv data-i18n="ev.h3">One engine, three kinds of account</h3>
-            <p class="chap-sub" data-rv data-i18n="ev.sub">All three in profit as of 9 Nov 2026, all at 1% risk per trade. These are short records.</p>
+            <p class="chap-sub" data-rv data-i18n="ev.sub">All three in profit as of 21 Dec 2026, with about 1% or less at risk per trade. November lost money on all three. These are short records.</p>
           </header>
           <div class="res-grid" data-rv>
             <div class="res">
-              <span class="label" data-i18n="res.real.k">Real money · gold</span>
-              <div class="res-v">+10.97%</div>
-              <p data-i18n="res.real.p">Gold on a real-money IG account since 8 Jul 2026: 62 trades, 67.7% won, deepest drawdown −3.32%.</p>
-              <p class="res-m" data-i18n="res.real.m">Pro-forma: nine deposits are removed and each trade’s result is applied to a constant capital base.</p>
+              <span class="label" data-i18n="res.real.k">Real money · gold account</span>
+              <div class="res-v">+11.38%</div>
+              <p data-i18n="res.real.p">A real-money IG account since 8 Jul 2026: 147 closed trades, 56.5% won, deepest drawdown −10.91%. Gold only until 14 Dec, when Nasdaq 100, Bitcoin and oil were added.</p>
+              <p class="res-m" data-i18n="res.real.m">Pro-forma: nine deposits and transfers are removed and each trade’s result is applied to a constant capital base.</p>
             </div>
             <div class="res">
               <span class="label" data-i18n="res.demo.k">IG demo accounts</span>
-              <div class="res-v">+7.9%</div>
-              <p data-i18n="res.demo.p">Two demo accounts trading every call unattended since 16 Oct 2026: 123 trades, 64% won, profit factor 1.66.</p>
-              <p class="res-m" data-i18n="res.demo.m">Simulated money at a real broker, after funding and fees.</p>
+              <div class="res-v">+10.9%</div>
+              <p data-i18n="res.demo.p">Two demo accounts trading unattended since 16 Oct 2026: 503 closed trades, 50% won, profit factor 1.17, deepest drawdown −23.1%.</p>
+              <p class="res-m" data-i18n="res.demo.m">Simulated money at a real broker, after funding and fees. Closed trades only; open positions are not counted.</p>
             </div>
             <div class="res">
               <span class="label" data-i18n="res.paper.k">Paper desk</span>
-              <div class="res-v">+15.5%</div>
-              <p data-i18n="res.paper.p">Recorded live since 27 Sep 2026: 86 trades, 66% won, deepest drawdown −4.3%.</p>
-              <p class="res-m" data-i18n="res.paper.m">The whole book since 1 Jun is +25.4%, but June to September was replayed afterwards.</p>
+              <div class="res-v">+13.7%</div>
+              <p data-i18n="res.paper.p">Recorded live since 27 Sep 2026: 207 trades, 56% won, deepest drawdown −9.0%.</p>
+              <p class="res-m" data-i18n="res.paper.m">The whole book since 1 Jun is +23.6%, but June to September was replayed afterwards.</p>
             </div>
           </div>
           <ol class="facts">
             <li data-rv>
               <span class="fact-v">60 / 60</span>
               <h4 data-i18n="fact.1.h">Simulation matches the broker</h4>
-              <p data-i18n="fact.1.p">On the 60 calls that both the demo accounts and the paper desk traded, the outcome had the same sign every time, within 0.10R per trade.</p>
+              <p data-i18n="fact.1.p">On the 60 calls that both the demo accounts and the paper desk traded up to 9 Nov 2026, the outcome had the same sign every time, within 0.10R per trade. The check has not been repeated since.</p>
             </li>
             <li data-rv>
-              <span class="fact-v">98%</span>
+              <span class="fact-v">94%</span>
               <h4 data-i18n="fact.2.h">Better than chance, so far</h4>
-              <p data-i18n="fact.2.p">The 67 paper-desk trades opened live since 6 Oct 2026 beat 98% of 2,000 coin-flip books.</p>
+              <p data-i18n="fact.2.p">The 183 paper-desk trades entered since 6 Oct 2026 and closed by 21 Dec beat 94% of 2,000 coin-flip books.</p>
             </li>
             <li data-rv>
-              <span class="fact-v">64 · 65%</span>
-              <h4 data-i18n="fact.3.h">Consistent execution</h4>
-              <p data-i18n="fact.3.p">Two demo accounts given the same calls won 64% and 65% of their trades. That shows the automation is reliable; it is not a second proof of the edge.</p>
+              <span class="fact-v">50%</span>
+              <h4 data-i18n="fact.3.h">Half the trades win</h4>
+              <p data-i18n="fact.3.p">On the demo accounts 50.3% of 503 closed trades won, with a profit factor of 1.17. The gain comes from winners being larger than losers, not from being right often.</p>
             </li>
           </ol>
         </div>
@@ -204,7 +204,7 @@
         <header class="chap-head">
           <p class="chap-tag"><b>02</b><span data-i18n="nav.book">Paper book</span></p>
           <h2 class="title" data-rv data-i18n="book.h2">The paper book,<br>in full<span class="pt">.</span></h2>
-          <p class="chap-sub wide" data-rv data-i18n="perf.sub">Every call of our five focus products — GOLD, NAS100, WTI, BTCUSD and ETHUSD on 1-, 2- and 4-day horizons — traded on a simulated $100K book with live 15-minute prices, spread and funding costs. Paper trading, not a live account — past performance does not guarantee future results.</p>
+          <p class="chap-sub wide" data-rv data-i18n="perf.sub">Every call of our five focus products — GOLD, NAS100, WTI, BTCUSD and ETHUSD on 1-, 2- and 4-day horizons — traded on a simulated $100K book with live 15-minute prices, spread and funding costs. Paper trading, not a live account — past performance does not guarantee future results. The totals include one EUR/USD trade of 11 Nov 2026.</p>
         </header>
 
         <!-- Paper Desk book of the focus 5 — filled by script.js from data/focus-book.json -->

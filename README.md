@@ -132,9 +132,10 @@ files by hand.
 ## Dated figures (update by hand)
 
 Some sections state results as of a fixed date. They are plain HTML, not live data, and each
-carries its date on the page. They come from the Brainy record as presented in the pitch deck
-of 11 Nov 2026 (figures as of 9 Nov 2026). When the record moves on, update the English text in
-`index.html` and the same keys in `i18n/mn.json` and `i18n/ko.json`:
+carries its date on the page. The results are as of 21 Dec 2026, from the track-record slides of
+the Brainy decks of that day; the source of each number is listed in `brainy-deepbeta`,
+`reports/pitch_deck/2026-12-21/record_refresh/make.py`. When the record moves on, update the
+English text in `index.html` and the same keys in `i18n/mn.json` and `i18n/ko.json`:
 
 | Where | Keys | What |
 |-------|------|------|
@@ -224,6 +225,13 @@ live desk on every push and every 3 hours, then deploys. It needs the repository
 secret `BRAINY_API_KEY` (Settings → Secrets and variables → Actions). Without the
 secret, or when the desk is unreachable, the committed snapshot is deployed
 instead, so commit a fresh export now and then as the fallback.
+
+As of 21 Dec 2026 the secret is not set, so every deploy ships the committed snapshot, and the key
+in the local `.env` opens only the calls API and the live chart (the exporters get a 403). Until a
+key that opens the Paper Desk is in place, export from the local book of record (`--reports`).
+
+EUR/USD was in this book for one day (one ticket, 11 Nov 2026). Its loss is part of the totals, so
+the chart lists it as a sixth row and the page says so.
 
 ## Platform section · every desk, every endpoint
 
