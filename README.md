@@ -302,6 +302,12 @@ The Brainy platform is linked from the header, the home page's platform band, th
 Brainy's own sign-in form, and keys are issued on request via
 nyam-ochir@deepbeta.mn.
 
+The **company introduction** is the one Brainy page that opens without a sign-in
+(`https://brainy.deepbeta.mn/intro/?lang=en` or `?lang=mn`; no Korean deck, so the Korean page links the
+English one). It is linked from the contact section (`cta.intro`) and the footer (`foot.intro`). The
+investor deck (valuation, round, fund terms) stays behind the sign-in: never link it or copy it here.
+This repo is public and is served as it is: a deck put in any folder here can be downloaded by anyone.
+
 ## Notes
 
 - DeepAlpha was a previously cooperated organization and is **no longer**
