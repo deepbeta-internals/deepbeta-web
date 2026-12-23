@@ -67,7 +67,7 @@ Each page is told as numbered chapters. A chapter is a `<section data-chapter="N
   mark links to the client's website in a new tab (`<a class="logo-plate" href="…"
   target="_blank" rel="noopener">`). Each practice row is a `<div>` whose `.practice-go` link
   covers the row, which is what lets a link sit inside it. Label the relationship as it is:
-  "Partner" for a firm that applies our solutions (Tavan Bogd Capital, tavanbogdcapital.com),
+  "Partner" for a firm that applies our solutions (Tavan Bogd Capital, tbcap.mn),
   "Showcase" for work built for a client (Unu Munkhiin Ekhlel LLC — Өнө мөнхийн эхлэл ХХК in
   Mongolian — art21.mn). Name a firm only with their consent, and claim only what is true of
   the relationship. A mark with its own alt text per language gets a `data-i18n` key
