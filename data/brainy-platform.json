@@ -234,7 +234,7 @@
     {
      "m": "GET",
      "p": "/dashboard/cfd_prices",
-     "d": "Dealable IG CFD quotes (bid / offer / spread / day stats) for the traded instruments, in model units",
+     "d": "Dealable CFD quotes (bid / offer / spread / day stats) for the traded instruments, in model units",
      "opt": [
       "symbols"
      ],
@@ -826,87 +826,6 @@
      "opt": [
       "select_models"
      ]
-    }
-   ]
-  },
-  "igtrading": {
-   "host": "https://brainy.deepbeta.mn",
-   "endpoints": [
-    {
-     "m": "GET",
-     "p": "/api/paper/account",
-     "d": "Demo account snapshot: balance + configured demo roles.",
-     "opt": [
-      "role"
-     ],
-     "try": "https://brainy.deepbeta.mn/api/paper/account"
-    },
-    {
-     "m": "GET",
-     "p": "/api/paper/journal",
-     "d": "Most recent paper-trading audit records (newest last).",
-     "opt": [
-      "limit"
-     ],
-     "try": "https://brainy.deepbeta.mn/api/paper/journal"
-    },
-    {
-     "m": "GET",
-     "p": "/api/paper/positions",
-     "d": "Open positions on the demo account (live from IG).",
-     "opt": [
-      "role"
-     ],
-     "try": "https://brainy.deepbeta.mn/api/paper/positions"
-    },
-    {
-     "m": "GET",
-     "p": "/ig-trading/api/asset/{symbol}",
-     "d": "One asset on the IG accounts: holdings, closed and unfilled tickets, by book / role / side, call quality",
-     "opt": [
-      "live"
-     ],
-     "try": "https://brainy.deepbeta.mn/ig-trading/api/asset/GOLD"
-    },
-    {
-     "m": "GET",
-     "p": "/ig-trading/api/digest/{day}",
-     "d": "The daily IG accounts digest (markdown) for a YYYY-MM-DD day",
-     "try": "https://brainy.deepbeta.mn/ig-trading/api/digest/2026-11-05"
-    },
-    {
-     "m": "GET",
-     "p": "/ig-trading/api/overview",
-     "d": "Accounts, holdings, close schedule, performance, assets, asset-to-asset, venues, health and insights.",
-     "opt": [
-      "live",
-      "force"
-     ],
-     "try": "https://brainy.deepbeta.mn/ig-trading/api/overview"
-    },
-    {
-     "m": "GET",
-     "p": "/ig-trading/api/pipeline",
-     "d": "The insights pipeline: scheduler, last passes, the flagged-insight history and the newest digest.",
-     "opt": [
-      "n"
-     ],
-     "try": "https://brainy.deepbeta.mn/ig-trading/api/pipeline"
-    },
-    {
-     "m": "POST",
-     "p": "/api/paper/close",
-     "d": "Close one open position on the demo account."
-    },
-    {
-     "m": "POST",
-     "p": "/api/paper/order",
-     "d": "Place ONE market order on the IG demo account."
-    },
-    {
-     "m": "POST",
-     "p": "/ig-trading/api/run",
-     "d": "Launch one insights pass now (reads the IG demo accounts)"
     }
    ]
   },

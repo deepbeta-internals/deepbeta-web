@@ -35,15 +35,16 @@ SPECS = {
     'technical': (f'{TECH_URL}/openapi.json', TECH_URL, ''),
 }
 
-# (service id, spec id, path prefixes) - first match wins. livedash and train mount the investor
+# (service id, spec id, path prefixes) - first match wins. A route of the main API that matches none is NOT published
+# (main() lists what was left out): the page is public, and an internal desk, or a path that names a broker or a client,
+# must not appear on it by itself. livedash and train mount the investor
 # router again; those copies are skipped because the investor group already lists them.
 ROUTES = (
     ('paperdesk', 'main', ('/paperdesk/',)),
-    ('igtrading', 'main', ('/ig-trading/', '/api/paper/')),
     ('focus', 'main', ('/focus1d', '/api/focus_dashboard')),
     ('investor', 'main', ('/investor/',)),
     ('monitoring', 'main', ('/monitoring/',)),
-    ('brainy', 'main', ('',)),
+    ('brainy', 'main', ('/dashboard/', '/api/inference/', '/api/bests', '/api/system', '/assets', '/health')),
     ('livedash', 'livedash', ('/api/',)),
     ('train', 'train', ('/api/',)),
     ('technical', 'technical', ('',)),
@@ -84,7 +85,7 @@ DESCRIBE = {
     '/dashboard/backtest': 'Backtest one (symbol, family, horizon, model) selection: equity, trades and metrics',
     '/dashboard/best_models_backtest': 'Best (family, horizon, model) per asset, ranked by validation backtest Sharpe / Calmar / drawdown / return',
     '/dashboard/best_up_assets': "Symbols that have a deployable best 'up' backtest entry at the interval",
-    '/dashboard/cfd_prices': 'Dealable IG CFD quotes (bid / offer / spread / day stats) for the traded instruments, in model units',
+    '/dashboard/cfd_prices': 'Dealable CFD quotes (bid / offer / spread / day stats) for the traded instruments, in model units',
     '/dashboard/manifest': 'Data manifest: raw, macro, feature and processed sets on disk',
     '/dashboard/model_garden': 'Model-garden coverage and tags (detail=true adds every combo row)',
     '/dashboard/model_garden/jobs': 'Recent model-garden build jobs',
@@ -105,9 +106,6 @@ DESCRIBE = {
     '/focus1d/api/sltp/{symbol}': 'Per-side stop / target bands at a given leverage - BTCUSD / ETHUSD',
     '/focus1d/api/train/{symbol}': 'Start training one focus 1D product (select_models=true runs the champion CV sweep first)',
     '/focus1d/horizons': 'The horizons page (HTML)',
-    '/ig-trading/api/asset/{symbol}': 'One asset on the IG accounts: holdings, closed and unfilled tickets, by book / role / side, call quality',
-    '/ig-trading/api/digest/{day}': 'The daily IG accounts digest (markdown) for a YYYY-MM-DD day',
-    '/ig-trading/api/run': 'Launch one insights pass now (reads the IG demo accounts)',
     '/paperdesk/api/chart/{symbol}': 'Candles, calls, tickets and key features for one focus product',
     '/paperdesk/api/daily': 'The daily desk report as markdown (date=YYYY-MM-DD, newest by default)',
     '/paperdesk/api/equity': 'Equity, balance, drawdown, exposure, margin and open-risk curve (res=1h / 4h / 1d)',
@@ -228,14 +226,8 @@ def _row(method, host, path, desc, req=(), opt=()):
 
 def build(headers: dict) -> dict:
     specs = {k: get_json(url, headers) for k, (url, _, _) in SPECS.items()}
-    try:  # the newest IG digest day, so the digest row gets a working link
-        SAMPLES['day'] = get_json(f'{BRAINY_URL}/ig-trading/api/pipeline?n=1', headers).get('digest_date') or ''
-    except (urllib.error.URLError, ValueError):
-        pass
-    if not SAMPLES.get('day'):
-        SAMPLES.pop('day', None)
-
     services: dict[str, dict] = {}
+    left_out: set[str] = set()
     for spec_id, (_, host, mount) in SPECS.items():
         for path, ops in specs[spec_id].get('paths', {}).items():
             for method, o in ops.items():
@@ -243,6 +235,8 @@ def build(headers: dict) -> dict:
                     continue
                 sid = next((s for s, sp, pre in ROUTES if sp == spec_id and any(path.startswith(p) for p in pre)), None)
                 if sid is None or path in SKIP_PATHS:
+                    if sid is None:
+                        left_out.add('/'.join((mount + path).split('/')[:2]) + '/')
                     continue
                 params = [p for p in o.get('parameters', []) if p.get('in') in ('path', 'query')
                           and p.get('name') not in ('access_key', 'endpoint_key')]
@@ -260,6 +254,8 @@ def build(headers: dict) -> dict:
             svc['endpoints'].append(_row(method, host, path, desc, opt=[s.strip() for s in opt.split(',') if s.strip()]))
     for svc in services.values():  # reads before writes, then by path
         svc['endpoints'].sort(key=lambda e: (e['m'] != 'GET', e['p']))
+    if left_out:
+        print('not published (no desk in ROUTES): ' + ' '.join(sorted(left_out)))
     return {
         'v': 1,
         'generated_utc': datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M:%S'),
