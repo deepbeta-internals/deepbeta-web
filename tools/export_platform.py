@@ -95,6 +95,7 @@ DESCRIBE = {
     '/dashboard/top_markets_assets': 'Curated top-markets symbol set used as the dashboard default filter',
     '/api/focus_dashboard/applied': 'The applied-models registry: the model each focus product serves',
     '/api/focus_dashboard/report': 'Generate the focus report as HTML or CSV (save=false skips the stored copy)',
+    '/paperdesk/api/tracks': 'The margin tracks (the book with at most 1 / 2 / 3 / 5 % of the account posted as margin): summaries + % return curves.',
     '/focus1d/api/horizons': '1d / 2d / 4d product families side by side for every focus product',
     '/focus1d/api/horizons/jobs': 'Running and recent horizon train / infer jobs',
     '/focus1d/api/horizons/infer/{symbol}/{k}': 'Start inference for one product at a k-day horizon',

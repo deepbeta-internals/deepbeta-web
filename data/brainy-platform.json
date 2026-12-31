@@ -908,7 +908,7 @@
     {
      "m": "GET",
      "p": "/paperdesk/api/tracks",
-     "d": "The risk tracks (the book at 1 / 2 / 3 / 5 % risk per call): summaries + % return curves.",
+     "d": "The margin tracks (the book with at most 1 / 2 / 3 / 5 % of the account posted as margin): summaries + % return curves.",
      "opt": [
       "res"
      ],
