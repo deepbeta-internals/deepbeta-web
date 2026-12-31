@@ -67,8 +67,8 @@
         <a href="/mn/#company" data-i18n="nav.company">Компани</a>
         <a href="/mn/#services" data-i18n="nav.services">Үйлчилгээ</a>
         <a href="/mn/technology/" data-i18n="nav.technology">Технологи</a>
-        <a href="/mn/results/" data-i18n="nav.results">Үр дүн</a>
         <a href="/mn/platform/" data-i18n="nav.platform">Платформ</a>
+        <a href="/mn/#investors" data-i18n="nav.investors">Хөрөнгө оруулагч</a>
         <a href="/mn/#contact" data-i18n="nav.contact">Холбоо барих</a>
       </nav>
       <div class="head-tools">
@@ -138,7 +138,7 @@
           </div>
 <pre class="pf-pre" data-code="curl"><code>export BRAINY_KEY=…   # your access key: keep it in the environment, never in code
 
-# the paper book behind the chart in Results
+# the paper book of the focus products
 curl -H "X-Access-Key: $BRAINY_KEY" https://brainy.deepbeta.mn/paperdesk/api/overview
 
 # today's model call for one asset, with backtest-aligned TP / SL
@@ -194,7 +194,7 @@ const tech = await (await fetch('https://technical.deepbeta.mn/api/asset/GOLD', 
           <article class="svc" data-svc="paperdesk">
             <div class="svc-top"><span class="svc-tag">TRADING</span><span class="svc-host">brainy.deepbeta.mn/paperdesk</span></div>
             <h3>Paper Desk</h3>
-            <p>Simulated live book of the five focus products, and the source of the paper-book chart in Results: equity, tickets, journal, what-if and risk tracks.</p>
+            <p>Simulated live book of the five focus products: equity, tickets, journal, what-if and risk tracks.</p>
             <div class="svc-links">
               <a class="btn btn-line btn-sm" href="https://brainy.deepbeta.mn/paperdesk/" target="_blank" rel="noopener">Open ↗</a>
               <button type="button" class="svc-eps" data-show="paperdesk" hidden></button>
@@ -329,8 +329,8 @@ const tech = await (await fetch('https://technical.deepbeta.mn/api/asset/GOLD', 
             <p data-i18n="next.tech.p">Моделиуд, нэгийг нь хэрхэн сонгодог, юуг хардаг, хаана ажилладаг, өдөр тутмын ажиллагаа.</p>
           </a>
           <a class="next-card" href="/mn/results/">
-            <b><span data-i18n="nav.results">Үр дүн</span><i class="arr" aria-hidden="true">→</i></b>
-            <p data-i18n="next.res.p">Дансны төрөл бүрийн бүртгэл, өдөр тутмын шалгалт, виртуал дансны бүрэн бүртгэл.</p>
+            <b><span data-i18n="nav.proof">Нотолгоо</span><i class="arr" aria-hidden="true">→</i></b>
+            <p data-i18n="next.proof.p">Бодит мөнгө хүртэлх дөрвөн шат, өдөр тутмын шалгалт, зоос шидэлтийн тест.</p>
           </a>
           <a class="next-card next-card--talk" href="/mn/#contact">
             <b><span data-i18n="practice.talk">Бидэнтэй холбогдох</span><i class="arr" aria-hidden="true">→</i></b>
@@ -346,16 +346,15 @@ const tech = await (await fetch('https://technical.deepbeta.mn/api/asset/GOLD', 
       <div class="foot-grid">
         <div class="foot-brand">
           <a class="wordmark" href="/mn/#top" aria-label="Deep Beta Technology LLC home">DeepBeta<span class="pt">.</span></a>
-          <p data-i18n="foot.tagline">Байгууллагад зориулсан квант ML модель, бэктест, AI шийдлүүд.</p>
+          <p data-i18n="foot.tagline">Зөвхөн B2B: байгууллагад зориулсан квант ML модель, бэктест, AI шийдлүүд.</p>
           <a class="foot-mail" href="mailto:nyam-ochir@deepbeta.mn">nyam-ochir@deepbeta.mn</a>
           <a class="foot-mail" href="tel:+97688802060">+976 8880 2060</a>
         </div>
         <nav class="foot-col" aria-label="Company">
           <h3 data-i18n="foot.company">Компани</h3>
           <a href="/mn/#company" data-i18n="foot.about">Бидний тухай</a>
-          <span data-i18n="foot.intro"><a href="https://brainy.deepbeta.mn/intro/?lang=mn" target="_blank" rel="noopener">Компанийн танилцуулга ↗</a></span>
-          <span data-i18n="foot.partner"><a href="https://brainy.deepbeta.mn/partner/?lang=mn" target="_blank" rel="noopener">Түншүүдэд зориулсан танилцуулга ↗</a></span>
           <a href="/mn/#services" data-i18n="nav.services">Үйлчилгээ</a>
+          <a href="/mn/#investors" data-i18n="nav.investors">Хөрөнгө оруулагч</a>
           <a href="/mn/#founder" data-i18n="nav.founder">Үүсгэн байгуулагч</a>
           <a href="/mn/#contact" data-i18n="nav.contact">Холбоо барих</a>
         </nav>
@@ -365,7 +364,7 @@ const tech = await (await fetch('https://technical.deepbeta.mn/api/asset/GOLD', 
           <a href="/mn/technology/#features" data-i18n="foot.inputs">Оролт</a>
           <a href="/mn/technology/#assets" data-i18n="foot.markets">Зах зээл</a>
           <a href="/mn/technology/#stack" data-i18n="foot.run">Өдрийн ажиллагаа</a>
-          <a href="/mn/results/" data-i18n="nav.results">Үр дүн</a>
+          <a href="/mn/results/" data-i18n="nav.proof">Нотолгоо</a>
         </nav>
         <nav class="foot-col" aria-label="Platform">
           <h3 data-i18n="nav.platform">Платформ</h3>
@@ -386,7 +385,7 @@ const tech = await (await fetch('https://technical.deepbeta.mn/api/asset/GOLD', 
 
       <div class="foot-mark" aria-hidden="true">DeepBeta<span class="pt">.</span></div>
 
-      <div class="foot-legal" data-i18n="footer.legal">© <span data-year></span> Deep Beta Technology LLC. Бүх эрх хуулиар хамгаалагдсан. Технологийн нийлүүлэгч — бид шийдэл, үйлчилгээ борлуулж, квант моделүүдээ лицензийн төлбөрөөр ашиглуулдаг; үйлчлүүлэгчийн данс, хөрөнгийг хэзээ ч кастодид авдаггүй, ашиг хуваадаггүй. Зөвхөн судалгаа, мэдээллийн зориулалттай. Хөрөнгө оруулалтын зөвлөгөө биш. Өнгөрсөн гүйцэтгэл ирээдүйн үр дүнг баталгаажуулахгүй.</div>
+      <div class="foot-legal" data-i18n="footer.legal">© <span data-year></span> Deep Beta Technology LLC. Бүх эрх хуулиар хамгаалагдсан. B2B технологийн нийлүүлэгч: бид шийдэл, үйлчилгээгээ зөвхөн байгууллагад борлуулж, квант моделүүдээ лицензийн төлбөрөөр ашиглуулдаг; үйлчлүүлэгчийн данс, хөрөнгийг хэзээ ч кастодид авдаггүй, ашиг хуваадаггүй. Зөвхөн судалгаа, мэдээллийн зориулалттай. Хөрөнгө оруулалтын зөвлөгөө, үнэт цаасны санал биш. Өнгөрсөн гүйцэтгэл ирээдүйн үр дүнг баталгаажуулахгүй.</div>
     </div>
   </footer>
 

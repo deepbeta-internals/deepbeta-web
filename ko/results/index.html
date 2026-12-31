@@ -15,8 +15,8 @@
   </script>
   <!-- SEO: tools/build_i18n_pages.py rewrites the tags marked data-seo for /mn/ and /ko/.
        Keep each marked tag on one line. -->
-  <title data-seo="title">성과 · 트랙 레코드와 페이퍼 북 · Deep Beta Technology</title>
-  <meta name="description" data-seo="description" content="계좌 종류별(실제 자금, 데모, 페이퍼 데스크) DeepBeta 기록과 각 기록의 기준일과 한계, 일일 점검, 포커스 5 페이퍼 북 전체." />
+  <title data-seo="title">검증 · 모델 검증 방법 · Deep Beta Technology</title>
+  <meta name="description" data-seo="description" content="DeepBeta가 모델을 검증하는 방법: 실제 자금까지의 네 단계, 일일 점검, 동전 던지기 테스트. 트랙 레코드는 기업과 투자자에게 요청 시 제공합니다." />
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <link rel="canonical" data-seo="canonical" href="https://www.deepbeta.mn/ko/results/" />
   <link rel="alternate" hreflang="en" href="https://www.deepbeta.mn/results/" />
@@ -28,8 +28,8 @@
   <!-- social cards -->
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="DeepBeta" />
-  <meta property="og:title" data-seo="title" content="성과 · 트랙 레코드와 페이퍼 북 · Deep Beta Technology" />
-  <meta property="og:description" data-seo="description" content="계좌 종류별(실제 자금, 데모, 페이퍼 데스크) DeepBeta 기록과 각 기록의 기준일과 한계, 일일 점검, 포커스 5 페이퍼 북 전체." />
+  <meta property="og:title" data-seo="title" content="검증 · 모델 검증 방법 · Deep Beta Technology" />
+  <meta property="og:description" data-seo="description" content="DeepBeta가 모델을 검증하는 방법: 실제 자금까지의 네 단계, 일일 점검, 동전 던지기 테스트. 트랙 레코드는 기업과 투자자에게 요청 시 제공합니다." />
   <meta property="og:url" data-seo="canonical" content="https://www.deepbeta.mn/ko/results/" />
   <meta property="og:locale" data-seo="locale" content="ko_KR" />
   <meta property="og:locale:alternate" data-seo="locale-alt" content="en_US" />
@@ -39,8 +39,8 @@
   <meta property="og:image:height" content="630" />
   <meta property="og:image:alt" content="DeepBeta — Quant ML models, backtesting and AI solutions" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" data-seo="title" content="성과 · 트랙 레코드와 페이퍼 북 · Deep Beta Technology" />
-  <meta name="twitter:description" data-seo="description" content="계좌 종류별(실제 자금, 데모, 페이퍼 데스크) DeepBeta 기록과 각 기록의 기준일과 한계, 일일 점검, 포커스 5 페이퍼 북 전체." />
+  <meta name="twitter:title" data-seo="title" content="검증 · 모델 검증 방법 · Deep Beta Technology" />
+  <meta name="twitter:description" data-seo="description" content="DeepBeta가 모델을 검증하는 방법: 실제 자금까지의 네 단계, 일일 점검, 동전 던지기 테스트. 트랙 레코드는 기업과 투자자에게 요청 시 제공합니다." />
   <meta name="twitter:image" content="https://www.deepbeta.mn/logo/og-image.jpg" />
 
   <!-- icons -->
@@ -55,7 +55,7 @@
   <link rel="stylesheet" href="/styles.css" />
 </head>
 <body>
-  <a class="skip" href="#performance" data-i18n="a11y.skip">본문으로 건너뛰기</a>
+  <a class="skip" href="#proof" data-i18n="a11y.skip">본문으로 건너뛰기</a>
 
   <!-- HEADER · identical on every page (tools/build_i18n_pages.py checks it; only the language links
        differ, pointing at this page's translations). One nav for every screen size: on small
@@ -67,8 +67,8 @@
         <a href="/ko/#company" data-i18n="nav.company">회사</a>
         <a href="/ko/#services" data-i18n="nav.services">서비스</a>
         <a href="/ko/technology/" data-i18n="nav.technology">기술</a>
-        <a href="/ko/results/" data-i18n="nav.results">성과</a>
         <a href="/ko/platform/" data-i18n="nav.platform">플랫폼</a>
+        <a href="/ko/#investors" data-i18n="nav.investors">투자자</a>
         <a href="/ko/#contact" data-i18n="nav.contact">문의</a>
       </nav>
       <div class="head-tools">
@@ -86,18 +86,18 @@
 
   <main id="top">
 
-    <!-- 01 · PROOF · the four steps, the daily checks and the evidence so far -->
-    <section id="performance" class="chapter page-top" data-chapter="01">
+    <!-- 01 · PROOF · the four steps and the daily checks. The method only: performance figures are not
+         published, the track record goes out by e-mail on request (README, "Track record") -->
+    <section id="proof" class="chapter page-top" data-chapter="01">
       <div class="wrap">
         <header class="chap-head">
           <p class="chap-tag"><b>01</b><span data-i18n="nav.proof">검증</span></p>
-          <h1 class="title" data-i18n="perf.h2">말로 믿지 마세요.<br>북을 직접 보세요<span class="pt">.</span></h1>
-          <p class="chap-sub" data-i18n="proof.sub">과거 데이터로 테스트하고, 데모 계좌로 검증하고, 매일 지켜봅니다. 아래의 모든 수치에는 기준일과 한계가 함께 적혀 있습니다.</p>
+          <h1 class="title" data-i18n="proof.h1">검증이 먼저.<br>실제 자금은 마지막<span class="pt">.</span></h1>
+          <p class="chap-sub" data-i18n="proof.sub">모델이 신뢰를 얻는 방법: 과거 데이터로 테스트하고, 데모 계좌로 검증하고, 매일 점검합니다.</p>
           <nav class="toc" aria-label="On this page">
             <a href="#ladder" data-i18n="toc.ladder">네 단계</a>
             <a href="#checks" data-i18n="toc.checks">일일 점검</a>
-            <a href="#evidence" data-i18n="toc.evidence">증거</a>
-            <a href="#book" data-i18n="nav.book">페이퍼 북</a>
+            <a href="#record" data-i18n="toc.record">트랙 레코드</a>
           </nav>
         </header>
 
@@ -111,17 +111,17 @@
           <li class="pf-step" data-rv style="--d:1">
             <span class="step">02</span>
             <h3 data-i18n="ladder.2.h">페이퍼 데스크</h3>
-            <p data-i18n="ladder.2.p">모의 북. 2026년 9월 27일부터 실시간으로 기록 중입니다.</p>
+            <p data-i18n="ladder.2.p">모든 콜을 나오는 즉시 기록하는 모의 북.</p>
           </li>
           <li class="pf-step" data-rv style="--d:2">
             <span class="step">03</span>
             <h3 data-i18n="ladder.3.h">데모 계좌</h3>
-            <p data-i18n="ladder.3.p">두 계좌가 2026년 10월 16일부터 무인으로 거래 중입니다.</p>
+            <p data-i18n="ladder.3.p">실제 브로커에서 모의 자금으로 콜을 무인 거래합니다.</p>
           </li>
           <li class="pf-step is-locked" data-rv style="--d:3">
             <span class="step">04</span>
             <h3 data-i18n="ladder.4.h">실계좌</h3>
-            <p data-i18n="ladder.4.p">실제 자금 계좌 3개가 2026년 11월 11일부터 정해진 리스크 한도 안에서 무인으로 거래 중입니다. 고객 계좌는 고객의 명시적 지시가 있을 때만 실거래를 시작합니다.</p>
+            <p data-i18n="ladder.4.p">실제 자금은 정해진 리스크 한도 안에서 거래합니다. 고객 계좌는 고객의 명시적 지시가 있을 때만 실거래를 시작합니다.</p>
           </li>
         </ol>
         <p class="aside-note" data-rv data-i18n="ladder.note">실제 자금은 맨 마지막입니다. 모든 모델이 이 네 단계를 오릅니다.</p>
@@ -150,105 +150,19 @@
           </ol>
         </div>
 
-        <!-- results by kind of account · dated figures from the Brainy record, not live data -->
-        <div id="evidence" class="block">
-          <header class="block-head">
-            <h3 class="subtitle" data-rv data-i18n="ev.h3">하나의 엔진, 세 종류의 계좌</h3>
-            <p class="chap-sub" data-rv data-i18n="ev.sub">2026년 12월 21일 기준 세 계좌 모두 수익이며, 거래당 리스크는 약 1% 이하입니다. 11월에는 세 계좌 모두 손실이었습니다. 아직 짧은 기록입니다.</p>
-          </header>
-          <div class="res-grid" data-rv>
-            <div class="res">
-              <span class="label" data-i18n="res.real.k">실제 자금 · 금 계좌</span>
-              <div class="res-v">+11.38%</div>
-              <p data-i18n="res.real.p">실제 자금 계좌, 2026년 7월 8일부터: 청산 거래 147건, 승률 56.5%, 최대 낙폭 −10.91%. 12월 14일 전까지는 금만 거래했고, 이후 나스닥 100·비트코인·원유가 추가되었습니다.</p>
-              <p class="res-m" data-i18n="res.real.m">프로포마: 아홉 차례의 입금과 이체를 제외하고 각 거래의 결과를 고정 자본 기준으로 적용했습니다.</p>
-            </div>
-            <div class="res">
-              <span class="label" data-i18n="res.demo.k">데모 계좌</span>
-              <div class="res-v">+10.9%</div>
-              <p data-i18n="res.demo.p">두 데모 계좌가 2026년 10월 16일부터 무인으로 거래: 청산 거래 503건, 승률 50%, 손익비(PF) 1.17, 최대 낙폭 −23.1%.</p>
-              <p class="res-m" data-i18n="res.demo.m">실제 브로커의 모의 자금이며, 펀딩과 수수료를 반영한 수치입니다. 청산된 거래만 집계했고 보유 중인 포지션은 제외했습니다.</p>
-            </div>
-            <div class="res">
-              <span class="label" data-i18n="res.paper.k">페이퍼 데스크</span>
-              <div class="res-v">+13.7%</div>
-              <p data-i18n="res.paper.p">2026년 9월 27일부터 실시간 기록: 207건 거래, 승률 56%, 최대 낙폭 −9.0%.</p>
-              <p class="res-m" data-i18n="res.paper.m">6월 1일 이후 전체 북은 +23.6%이지만, 6~9월은 사후에 재생한 구간입니다.</p>
-            </div>
+        <!-- the track record: on request only -->
+        <div id="record" class="pf-band" data-rv>
+          <div>
+            <span class="label" data-i18n="toc.record">트랙 레코드</span>
+            <h3 data-i18n="record.h">기업과 투자자에게 요청 시 제공합니다.</h3>
+            <p data-i18n="record.p">실제 자금, 데모, 페이퍼 결과를 각각의 기준일과 한계와 함께 제공합니다. 어떤 분인지 알려 주시면 이메일로 보내 드립니다.</p>
           </div>
-          <ol class="facts">
-            <li data-rv>
-              <span class="fact-v">60 / 60</span>
-              <h4 data-i18n="fact.1.h">시뮬레이션이 브로커와 일치</h4>
-              <p data-i18n="fact.1.p">2026년 11월 9일까지 데모 계좌와 페이퍼 데스크가 함께 거래한 60개 콜에서 결과의 부호가 매번 같았고, 차이는 거래당 0.10R 이내였습니다. 이후 이 점검은 다시 하지 않았습니다.</p>
-            </li>
-            <li data-rv>
-              <span class="fact-v">94%</span>
-              <h4 data-i18n="fact.2.h">지금까지는 우연보다 낫다</h4>
-              <p data-i18n="fact.2.p">2026년 10월 6일 이후 진입해 12월 21일까지 청산된 페이퍼 데스크 거래 183건이 동전 던지기 북 2,000개 중 94%를 앞섰습니다.</p>
-            </li>
-            <li data-rv>
-              <span class="fact-v">50%</span>
-              <h4 data-i18n="fact.3.h">거래의 절반이 수익</h4>
-              <p data-i18n="fact.3.p">데모 계좌의 청산 거래 503건 중 50.3%가 수익이었고 손익비(PF)는 1.17입니다. 수익은 자주 맞혀서가 아니라 이익 거래가 손실 거래보다 커서 나옵니다.</p>
-            </li>
-          </ol>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- 02 · THE PAPER BOOK · focus 5, filled by script.js from data/focus-book.json -->
-    <section id="book" class="chapter" data-chapter="02">
-      <div class="wrap">
-        <header class="chap-head">
-          <p class="chap-tag"><b>02</b><span data-i18n="nav.book">페이퍼 북</span></p>
-          <h2 class="title" data-rv data-i18n="book.h2">페이퍼 북<br>전체 보기<span class="pt">.</span></h2>
-          <p class="chap-sub wide" data-rv data-i18n="perf.sub">다섯 개 포커스 상품(GOLD, NAS100, WTI, BTCUSD, ETHUSD)의 1·2·4일 호라이즌 시그널을 모두 실시간 15분 가격과 스프레드·펀딩 비용을 반영해 $100K 모의(페이퍼) 북에서 거래했습니다. 실제 계좌가 아닌 모의 거래이며, 과거 성과가 미래 결과를 보장하지 않습니다. 합계에는 2026년 11월 11일의 EUR/USD 거래 1건이 포함되어 있습니다.</p>
-        </header>
-
-        <!-- Paper Desk book of the focus 5 — filled by script.js from data/focus-book.json -->
-        <div class="book is-loading" data-book-root>
-          <p class="book-note" data-book="note"></p>
-          <div class="kpi-grid" data-book="kpis"></div>
-
-          <div class="book-grid">
-            <div class="book-card book-chart">
-              <div class="bc-head">
-                <h3 class="bc-title">EQUITY</h3>
-                <div class="seg" role="group" aria-label="Chart view" data-book="view">
-                  <button type="button" data-view="book" class="active" aria-pressed="true">book</button>
-                  <button type="button" data-view="assets" aria-pressed="false">by asset</button>
-                </div>
-                <div class="seg" role="group" aria-label="Resolution" data-book="res">
-                  <button type="button" data-res="1h" aria-pressed="false">1h</button>
-                  <button type="button" data-res="4h" class="active" aria-pressed="true">4h</button>
-                  <button type="button" data-res="1d" aria-pressed="false">1d</button>
-                </div>
-                <a class="btn btn-line btn-sm bc-cta" href="https://brainy.deepbeta.mn/paperdesk/" target="_blank" rel="noopener" data-i18n="perf.cta">페이퍼 데스크 열기 ↗</a>
-              </div>
-              <div class="bc-legend" data-book="legend"></div>
-              <div class="bc-plot" data-book="plot" tabindex="0" role="group"
-                   aria-label="Paper book equity, drawdown and exposure over time. Use the left and right arrow keys to step through time."></div>
-              <div class="bc-months" data-book="months"></div>
-            </div>
-
-            <aside class="book-side">
-              <div class="book-card">
-                <h3 class="side-title">FOCUS 5 <span class="muted">· P&amp;L by asset</span></h3>
-                <ul class="asset-list" data-book="assets"></ul>
-              </div>
-              <div class="book-card">
-                <h3 class="side-title">EDGE VS COIN-FLIP</h3>
-                <div data-book="coinflip"></div>
-              </div>
-            </aside>
+          <div class="pf-band-ctas">
+            <span data-i18n="record.cta"><a class="btn btn-gold" href="mailto:nyam-ochir@deepbeta.mn?subject=요청:%20트랙%20레코드&amp;body=회사:%0D%0A이름,%20직책:%0D%0A궁금한%20내용:%0D%0A"><b>트랙 레코드 요청</b><i class="arr" aria-hidden="true">→</i></a></span>
           </div>
-          <p class="book-empty muted small" hidden>Paper book data is unavailable right now — open the paper desk on Brainy for the live book.</p>
         </div>
       </div>
     </section>
-
 
     <!-- keep reading: the other pages and the contact -->
     <section class="next" aria-label="Keep reading">
@@ -277,16 +191,15 @@
       <div class="foot-grid">
         <div class="foot-brand">
           <a class="wordmark" href="/ko/#top" aria-label="Deep Beta Technology LLC home">DeepBeta<span class="pt">.</span></a>
-          <p data-i18n="foot.tagline">기업을 위한 퀀트 ML 모델, 백테스팅, AI 솔루션.</p>
+          <p data-i18n="foot.tagline">B2B 전용: 기업을 위한 퀀트 ML 모델, 백테스팅, AI 솔루션.</p>
           <a class="foot-mail" href="mailto:nyam-ochir@deepbeta.mn">nyam-ochir@deepbeta.mn</a>
           <a class="foot-mail" href="tel:+97688802060">+976 8880 2060</a>
         </div>
         <nav class="foot-col" aria-label="Company">
           <h3 data-i18n="foot.company">회사</h3>
           <a href="/ko/#company" data-i18n="foot.about">회사 소개</a>
-          <span data-i18n="foot.intro"><a href="https://brainy.deepbeta.mn/intro/?lang=en" target="_blank" rel="noopener">회사 소개 자료 (영문) ↗</a></span>
-          <span data-i18n="foot.partner"><a href="https://brainy.deepbeta.mn/partner/?lang=en" target="_blank" rel="noopener">파트너 소개 자료 (영문) ↗</a></span>
           <a href="/ko/#services" data-i18n="nav.services">서비스</a>
+          <a href="/ko/#investors" data-i18n="nav.investors">투자자</a>
           <a href="/ko/#founder" data-i18n="nav.founder">설립자</a>
           <a href="/ko/#contact" data-i18n="nav.contact">문의</a>
         </nav>
@@ -296,7 +209,7 @@
           <a href="/ko/technology/#features" data-i18n="foot.inputs">입력</a>
           <a href="/ko/technology/#assets" data-i18n="foot.markets">시장</a>
           <a href="/ko/technology/#stack" data-i18n="foot.run">일일 실행</a>
-          <a href="/ko/results/" data-i18n="nav.results">성과</a>
+          <a href="/ko/results/" data-i18n="nav.proof">검증</a>
         </nav>
         <nav class="foot-col" aria-label="Platform">
           <h3 data-i18n="nav.platform">플랫폼</h3>
@@ -317,7 +230,7 @@
 
       <div class="foot-mark" aria-hidden="true">DeepBeta<span class="pt">.</span></div>
 
-      <div class="foot-legal" data-i18n="footer.legal">© <span data-year></span> Deep Beta Technology LLC. 모든 권리 보유. 기술 공급자 — 솔루션과 서비스를 판매하고 퀀트 모델을 라이선스 비용으로 제공하며, 고객의 계좌나 자산을 수탁하지 않고 수익을 배분하지 않습니다. 연구/정보 제공 목적. 투자 자문이 아닙니다. 과거 성과는 미래 결과를 보장하지 않습니다.</div>
+      <div class="foot-legal" data-i18n="footer.legal">© <span data-year></span> Deep Beta Technology LLC. 모든 권리 보유. B2B 기술 공급자: 솔루션과 서비스를 기업에만 판매하고 퀀트 모델을 라이선스 비용으로 제공하며, 고객의 계좌나 자산을 수탁하지 않고 수익을 배분하지 않습니다. 연구/정보 제공 목적. 투자 자문이나 증권 매수 권유가 아닙니다. 과거 성과는 미래 결과를 보장하지 않습니다.</div>
     </div>
   </footer>
 

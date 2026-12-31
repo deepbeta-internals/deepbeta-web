@@ -67,8 +67,8 @@
         <a href="/ko/#company" data-i18n="nav.company">회사</a>
         <a href="/ko/#services" data-i18n="nav.services">서비스</a>
         <a href="/ko/technology/" data-i18n="nav.technology">기술</a>
-        <a href="/ko/results/" data-i18n="nav.results">성과</a>
         <a href="/ko/platform/" data-i18n="nav.platform">플랫폼</a>
+        <a href="/ko/#investors" data-i18n="nav.investors">투자자</a>
         <a href="/ko/#contact" data-i18n="nav.contact">문의</a>
       </nav>
       <div class="head-tools">
@@ -138,7 +138,7 @@
           </div>
 <pre class="pf-pre" data-code="curl"><code>export BRAINY_KEY=…   # your access key: keep it in the environment, never in code
 
-# the paper book behind the chart in Results
+# the paper book of the focus products
 curl -H "X-Access-Key: $BRAINY_KEY" https://brainy.deepbeta.mn/paperdesk/api/overview
 
 # today's model call for one asset, with backtest-aligned TP / SL
@@ -194,7 +194,7 @@ const tech = await (await fetch('https://technical.deepbeta.mn/api/asset/GOLD', 
           <article class="svc" data-svc="paperdesk">
             <div class="svc-top"><span class="svc-tag">TRADING</span><span class="svc-host">brainy.deepbeta.mn/paperdesk</span></div>
             <h3>Paper Desk</h3>
-            <p>Simulated live book of the five focus products, and the source of the paper-book chart in Results: equity, tickets, journal, what-if and risk tracks.</p>
+            <p>Simulated live book of the five focus products: equity, tickets, journal, what-if and risk tracks.</p>
             <div class="svc-links">
               <a class="btn btn-line btn-sm" href="https://brainy.deepbeta.mn/paperdesk/" target="_blank" rel="noopener">Open ↗</a>
               <button type="button" class="svc-eps" data-show="paperdesk" hidden></button>
@@ -329,8 +329,8 @@ const tech = await (await fetch('https://technical.deepbeta.mn/api/asset/GOLD', 
             <p data-i18n="next.tech.p">모델, 모델을 고르는 방법, 모델이 보는 데이터, 적용 시장, 일일 실행.</p>
           </a>
           <a class="next-card" href="/ko/results/">
-            <b><span data-i18n="nav.results">성과</span><i class="arr" aria-hidden="true">→</i></b>
-            <p data-i18n="next.res.p">계좌 종류별 기록, 일일 점검, 페이퍼 북 전체.</p>
+            <b><span data-i18n="nav.proof">검증</span><i class="arr" aria-hidden="true">→</i></b>
+            <p data-i18n="next.proof.p">실제 자금까지의 네 단계, 일일 점검, 동전 던지기 테스트.</p>
           </a>
           <a class="next-card next-card--talk" href="/ko/#contact">
             <b><span data-i18n="practice.talk">문의하기</span><i class="arr" aria-hidden="true">→</i></b>
@@ -346,16 +346,15 @@ const tech = await (await fetch('https://technical.deepbeta.mn/api/asset/GOLD', 
       <div class="foot-grid">
         <div class="foot-brand">
           <a class="wordmark" href="/ko/#top" aria-label="Deep Beta Technology LLC home">DeepBeta<span class="pt">.</span></a>
-          <p data-i18n="foot.tagline">기업을 위한 퀀트 ML 모델, 백테스팅, AI 솔루션.</p>
+          <p data-i18n="foot.tagline">B2B 전용: 기업을 위한 퀀트 ML 모델, 백테스팅, AI 솔루션.</p>
           <a class="foot-mail" href="mailto:nyam-ochir@deepbeta.mn">nyam-ochir@deepbeta.mn</a>
           <a class="foot-mail" href="tel:+97688802060">+976 8880 2060</a>
         </div>
         <nav class="foot-col" aria-label="Company">
           <h3 data-i18n="foot.company">회사</h3>
           <a href="/ko/#company" data-i18n="foot.about">회사 소개</a>
-          <span data-i18n="foot.intro"><a href="https://brainy.deepbeta.mn/intro/?lang=en" target="_blank" rel="noopener">회사 소개 자료 (영문) ↗</a></span>
-          <span data-i18n="foot.partner"><a href="https://brainy.deepbeta.mn/partner/?lang=en" target="_blank" rel="noopener">파트너 소개 자료 (영문) ↗</a></span>
           <a href="/ko/#services" data-i18n="nav.services">서비스</a>
+          <a href="/ko/#investors" data-i18n="nav.investors">투자자</a>
           <a href="/ko/#founder" data-i18n="nav.founder">설립자</a>
           <a href="/ko/#contact" data-i18n="nav.contact">문의</a>
         </nav>
@@ -365,7 +364,7 @@ const tech = await (await fetch('https://technical.deepbeta.mn/api/asset/GOLD', 
           <a href="/ko/technology/#features" data-i18n="foot.inputs">입력</a>
           <a href="/ko/technology/#assets" data-i18n="foot.markets">시장</a>
           <a href="/ko/technology/#stack" data-i18n="foot.run">일일 실행</a>
-          <a href="/ko/results/" data-i18n="nav.results">성과</a>
+          <a href="/ko/results/" data-i18n="nav.proof">검증</a>
         </nav>
         <nav class="foot-col" aria-label="Platform">
           <h3 data-i18n="nav.platform">플랫폼</h3>
@@ -386,7 +385,7 @@ const tech = await (await fetch('https://technical.deepbeta.mn/api/asset/GOLD', 
 
       <div class="foot-mark" aria-hidden="true">DeepBeta<span class="pt">.</span></div>
 
-      <div class="foot-legal" data-i18n="footer.legal">© <span data-year></span> Deep Beta Technology LLC. 모든 권리 보유. 기술 공급자 — 솔루션과 서비스를 판매하고 퀀트 모델을 라이선스 비용으로 제공하며, 고객의 계좌나 자산을 수탁하지 않고 수익을 배분하지 않습니다. 연구/정보 제공 목적. 투자 자문이 아닙니다. 과거 성과는 미래 결과를 보장하지 않습니다.</div>
+      <div class="foot-legal" data-i18n="footer.legal">© <span data-year></span> Deep Beta Technology LLC. 모든 권리 보유. B2B 기술 공급자: 솔루션과 서비스를 기업에만 판매하고 퀀트 모델을 라이선스 비용으로 제공하며, 고객의 계좌나 자산을 수탁하지 않고 수익을 배분하지 않습니다. 연구/정보 제공 목적. 투자 자문이나 증권 매수 권유가 아닙니다. 과거 성과는 미래 결과를 보장하지 않습니다.</div>
     </div>
   </footer>
 

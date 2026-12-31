@@ -67,8 +67,8 @@
         <a href="/#company" data-i18n="nav.company">Company</a>
         <a href="/#services" data-i18n="nav.services">Services</a>
         <a href="/technology/" data-i18n="nav.technology">Technology</a>
-        <a href="/results/" data-i18n="nav.results">Results</a>
         <a href="/platform/" data-i18n="nav.platform">Platform</a>
+        <a href="/#investors" data-i18n="nav.investors">Investors</a>
         <a href="/#contact" data-i18n="nav.contact">Contact</a>
       </nav>
       <div class="head-tools">
@@ -138,7 +138,7 @@
           </div>
 <pre class="pf-pre" data-code="curl"><code>export BRAINY_KEY=…   # your access key: keep it in the environment, never in code
 
-# the paper book behind the chart in Results
+# the paper book of the focus products
 curl -H "X-Access-Key: $BRAINY_KEY" https://brainy.deepbeta.mn/paperdesk/api/overview
 
 # today's model call for one asset, with backtest-aligned TP / SL
@@ -194,7 +194,7 @@ const tech = await (await fetch('https://technical.deepbeta.mn/api/asset/GOLD', 
           <article class="svc" data-svc="paperdesk">
             <div class="svc-top"><span class="svc-tag">TRADING</span><span class="svc-host">brainy.deepbeta.mn/paperdesk</span></div>
             <h3>Paper Desk</h3>
-            <p>Simulated live book of the five focus products, and the source of the paper-book chart in Results: equity, tickets, journal, what-if and risk tracks.</p>
+            <p>Simulated live book of the five focus products: equity, tickets, journal, what-if and risk tracks.</p>
             <div class="svc-links">
               <a class="btn btn-line btn-sm" href="https://brainy.deepbeta.mn/paperdesk/" target="_blank" rel="noopener">Open ↗</a>
               <button type="button" class="svc-eps" data-show="paperdesk" hidden></button>
@@ -329,8 +329,8 @@ const tech = await (await fetch('https://technical.deepbeta.mn/api/asset/GOLD', 
             <p data-i18n="next.tech.p">The models, how one is chosen, what they see, where they work and the daily run.</p>
           </a>
           <a class="next-card" href="/results/">
-            <b><span data-i18n="nav.results">Results</span><i class="arr" aria-hidden="true">→</i></b>
-            <p data-i18n="next.res.p">The record by kind of account, the daily checks and the full paper book.</p>
+            <b><span data-i18n="nav.proof">Proof</span><i class="arr" aria-hidden="true">→</i></b>
+            <p data-i18n="next.proof.p">The four steps to real money, the daily checks and the coin-flip test.</p>
           </a>
           <a class="next-card next-card--talk" href="/#contact">
             <b><span data-i18n="practice.talk">Talk to us</span><i class="arr" aria-hidden="true">→</i></b>
@@ -346,16 +346,15 @@ const tech = await (await fetch('https://technical.deepbeta.mn/api/asset/GOLD', 
       <div class="foot-grid">
         <div class="foot-brand">
           <a class="wordmark" href="/#top" aria-label="Deep Beta Technology LLC home">DeepBeta<span class="pt">.</span></a>
-          <p data-i18n="foot.tagline">Quant ML models, backtesting and AI solutions for enterprises.</p>
+          <p data-i18n="foot.tagline">B2B only: quant ML models, backtesting and AI solutions for businesses.</p>
           <a class="foot-mail" href="mailto:nyam-ochir@deepbeta.mn">nyam-ochir@deepbeta.mn</a>
           <a class="foot-mail" href="tel:+97688802060">+976 8880 2060</a>
         </div>
         <nav class="foot-col" aria-label="Company">
           <h3 data-i18n="foot.company">Company</h3>
           <a href="/#company" data-i18n="foot.about">About us</a>
-          <span data-i18n="foot.intro"><a href="https://brainy.deepbeta.mn/intro/?lang=en" target="_blank" rel="noopener">Company introduction ↗</a></span>
-          <span data-i18n="foot.partner"><a href="https://brainy.deepbeta.mn/partner/?lang=en" target="_blank" rel="noopener">Partner overview ↗</a></span>
           <a href="/#services" data-i18n="nav.services">Services</a>
+          <a href="/#investors" data-i18n="nav.investors">Investors</a>
           <a href="/#founder" data-i18n="nav.founder">Founder</a>
           <a href="/#contact" data-i18n="nav.contact">Contact</a>
         </nav>
@@ -365,7 +364,7 @@ const tech = await (await fetch('https://technical.deepbeta.mn/api/asset/GOLD', 
           <a href="/technology/#features" data-i18n="foot.inputs">Inputs</a>
           <a href="/technology/#assets" data-i18n="foot.markets">Markets</a>
           <a href="/technology/#stack" data-i18n="foot.run">Daily run</a>
-          <a href="/results/" data-i18n="nav.results">Results</a>
+          <a href="/results/" data-i18n="nav.proof">Proof</a>
         </nav>
         <nav class="foot-col" aria-label="Platform">
           <h3 data-i18n="nav.platform">Platform</h3>
@@ -387,10 +386,10 @@ const tech = await (await fetch('https://technical.deepbeta.mn/api/asset/GOLD', 
       <div class="foot-mark" aria-hidden="true">DeepBeta<span class="pt">.</span></div>
 
       <div class="foot-legal" data-i18n="footer.legal">
-        © <span data-year></span> Deep Beta Technology LLC. All rights reserved. Technology provider —
-        we sell solutions and services and license our quant models for a fee; we never hold client
-        accounts or assets in custody and never split profits. Research / informational use.
-        Not investment advice. Past performance does not guarantee future results.
+        © <span data-year></span> Deep Beta Technology LLC. All rights reserved. B2B technology provider:
+        we sell solutions and services to businesses only and license our quant models for a fee; we never
+        hold client accounts or assets in custody and never split profits. Research / informational use.
+        Not investment advice and not an offer of securities. Past performance does not guarantee future results.
       </div>
     </div>
   </footer>

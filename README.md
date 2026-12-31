@@ -10,7 +10,7 @@ A 13-model quantitative ML investing platform. The site links to the internal
 Static — no bundler. One standard-library Python step at deploy generates the `/mn/` and
 `/ko/` pages (see *Languages & SEO*); on any other host, run it into the output directory too.
 
-- [index.html](index.html) — the home page: who we are and what we do, in eight short chapters
+- [index.html](index.html) — the home page: who we are and what we do, in short chapters
 - [technology/index.html](technology/index.html), [results/index.html](results/index.html),
   [platform/index.html](platform/index.html) — the detail pages
 - [styles.css](styles.css), [script.js](script.js) — shared by every page
@@ -18,17 +18,26 @@ Static — no bundler. One standard-library Python step at deploy generates the 
   The logo set is in `logo/deepbeta/` (see *Brand logos*)
 - `i18n/mn.json`, `i18n/ko.json` — Mongolian / Korean page text and meta tags
 - `robots.txt`, `sitemap.xml`, `favicon.ico`
-- `data/focus-book.json` — the focus 5 paper book behind the performance chart
 - `data/brainy-platform.json` — the Brainy endpoint catalogue behind the platform section
-- `tools/` — exporters that write the two JSON files, and the language-page builder (not deployed)
+- `tools/` — the exporters (endpoint catalogue, paper book), the logo builder and the language-page builder
 
 ## Page structure & design conventions
 
 **The home page introduces the company; the detail lives one click away.** A first-time visitor
-should learn who we are, what we do, how it works, what it has shown and how to reach us in
-about ten screens. Model cards, pipeline layers, charts and API routes belong on the detail pages,
+should learn who we are, what we do, how it works, that we are looking for investors and how to reach us in
+about ten screens. Model cards, pipeline layers and API routes belong on the detail pages,
 with a short summary and a link from the home page. Before adding a block to `index.html`, ask
 whether a visitor deciding to talk to us needs it, or whether it belongs on a detail page.
+
+**Four rules for the text** (31 Dec 2026):
+
+1. **B2B only.** We sell to businesses, never to individuals. The hero, the company facts, the services
+   intro, the footer and the search description all say so; keep new text in line with it.
+2. **Introduce, don't report.** Technical facts (markets, agents, the daily run, how a model is tested) are
+   fine. Performance figures are not published: see *Track record*.
+3. **Decks go out by e-mail.** No page links a deck: see *Decks and investor information*.
+4. **We are looking for investors**, and `#investors` says it with the technology. No valuation, round, terms
+   or expected return on the site.
 
 Each page is told as numbered chapters. A chapter is a `<section data-chapter="NN">` with a
 `.chap-tag` (number + name) and a headline.
@@ -42,10 +51,10 @@ Each page is told as numbered chapters. A chapter is a `<section data-chapter="N
 | — | `.numbers` | What runs every day: markets, calls, risk per trade, custody |
 | 02 | `#services` | The three practices, with partners and showcases |
 | 03 | `#approach` | The daily run in six plain steps, and the platform band (links to /technology/, /platform/) |
-| 04 | `#difference` | A desk by hand and with DeepBeta (from the pitch deck) |
-| 05 | `#record` | The three account results, the coin-flip fact, a link to /results/ |
+| 04 | `#difference` | A desk by hand and with DeepBeta (from the pitch deck), a link to /results/ |
+| 05 | `#investors` | We are looking for investors: the technology in three facts, a request by e-mail |
 | 06 | `#founder` | The founder and the founder's former collaborations (`#partners`) |
-| 07 | `#contact` | Contact |
+| 07 | `#contact` | Contact, and three requests by e-mail: company introduction, partner overview, investor information |
 
 **Detail pages** — each opens with a `.page-top` chapter (the page's `h1` and an "on this page"
 `.toc`) and closes with the `.next` band (the other pages and the contact).
@@ -53,7 +62,7 @@ Each page is told as numbered chapters. A chapter is a `<section data-chapter="N
 | Page | Chapters |
 |------|----------|
 | `/technology/` | 01 `#engine`: models (`#models`), selection (`#selection`), inputs (`#features`), markets and session clocks (`#assets`) · 02 `#stack`: the daily run, side pipelines, integrations, the seven layers · 03 `#principles` |
-| `/results/` | 01 `#performance`: the four steps (`#ladder`), daily checks (`#checks`), evidence (`#evidence`) · 02 `#book`: the focus 5 paper book |
+| `/results/` (named "Proof") | 01 `#proof`: the four steps (`#ladder`), daily checks (`#checks`), the track record on request (`#record`). Not in the header nav: reached from the home page, the footer and the "keep reading" bands |
 | `/platform/` | 01 `#platform`: access (`#access`), quick start (`#api`), desks (`#desks`), endpoint explorer (`#endpoints`) |
 
 - **Shared header and footer.** They are copied into all four pages and must stay identical
@@ -103,8 +112,7 @@ Each page is told as numbered chapters. A chapter is a `<section data-chapter="N
   home page the link of the chapter on screen; a chapter can borrow another's link with `data-nav`.
 - **Nothing shown as live unless it is.** The tape stays hidden until the price feed answers,
   and the session clocks are computed in the browser from regular exchange hours.
-- The hero terrain is decoration drawn from noise, not data. Performance numbers appear only in
-  `#record` (home) and on `/results/`, each next to its date and its caveat.
+- The hero terrain is decoration drawn from noise, not data. Performance numbers appear nowhere.
 
 ## Brand logos
 
@@ -130,29 +138,28 @@ rounds it) are drawn from the same outlines. Everything here is generated by
 (SIL Open Font License); change the colours or proportions there and re-run it, don't edit the
 files by hand.
 
-## Dated figures (update by hand)
+## Track record
 
-Some sections state results as of a fixed date. They are plain HTML, not live data, and each
-carries its date on the page. The results are as of 21 Dec 2026, from the track-record slides of
-the Brainy decks of that day; the source of each number is listed in `brainy-deepbeta`,
-`reports/pitch_deck/2026-12-21/record_refresh/make.py`. When the record moves on, update the
-English text in `index.html` and the same keys in `i18n/mn.json` and `i18n/ko.json`:
+Performance figures (returns, win rates, drawdowns, the paper book) are **not on the site** and not in this
+repo's served files. Since 31 Dec 2026 the track record goes out by e-mail to businesses and investors who ask;
+`/results/` explains the method and ends with that request. Don't put a single good number back on a page: a
+result needs its account type, start date and caveat beside it, which is what the e-mailed record is for.
+
+[tools/export_focus_book.py](tools/export_focus_book.py) still writes the paper book to `data/focus-book.json`
+for use on this computer. No page reads that file and git ignores it: everything committed here is served.
+
+The figures that do appear describe the engine, not its returns. When the engine changes, update the English
+text and the same keys in `i18n/mn.json` and `i18n/ko.json`:
 
 | Where | Keys | What |
 |-------|------|------|
 | `/` `.numbers`, `#approach`, `#difference` | `num.*`, `how.*`, `diff.*` | What runs every day, the six steps, the before / after table |
-| `/` `#record` | `ev.sub`, `res.*`, `fact.2.*` | The three account results (same keys as on /results/) |
+| `/` `#investors` | `inv.*` | Agents on watch, candidates tested, minutes from data to decision |
 | `/technology/` `#stack` | `glance.*`, `clock.*`, `lane.*`, `flows.*` | The daily run, its clock, the three side pipelines, integrations |
 | `/technology/` `#selection` | `select.*`, `split.*`, `lesson.*`, `team.p` | How a model is chosen (70 / 20 / 10, the October lesson) |
-| `/results/` `#performance` | `ladder.*`, `check.*` | The four steps to real money, the daily checks |
-| `/results/` `#evidence` | `ev.*`, `res.*`, `fact.*` | Results by kind of account, and what the live record shows |
+| `/results/` | `ladder.*`, `check.*` | The four steps to real money, the daily checks |
 
-The result tiles are written out twice (home and /results/) with the same keys: change both
-English copies together.
-
-Rules for these blocks: every result names its account type (real money, demo, paper), its
-start date and its caveat; a pro-forma figure says so; nothing is called live. The countdown
-in the daily clock is computed in the browser from 00:00 UTC, when the daily candle closes.
+The countdown in the daily clock is computed in the browser from 00:00 UTC, when the daily candle closes.
 
 ## Languages & SEO
 
@@ -179,7 +186,7 @@ Never edit the pages under `mn/` or `ko/` by hand; the next run overwrites them.
 
 - To change or add a translation, edit `i18n/<lang>.json`, not `script.js`.
 - New translatable text needs a `data-i18n="key"` and an entry in each JSON. A key can be used
-  on several pages (the nav, the result tiles).
+  on several pages (the nav, the "keep reading" cards).
 - Use root-absolute paths (`/styles.css`, `/data/…`, `/results/`) in the pages and `script.js`:
   the same markup is served from `/mn/` and `/ko/`.
 - Adding a page: create `<name>/index.html` with the shared header and footer, add `<name>` to
@@ -200,39 +207,6 @@ BRAINY_API_KEY=...      # sent as the X-Access-Key header
 It is a master key (admin role): it must never appear in `index.html`,
 `script.js` or anything under `data/`. The exported JSON holds numbers, paths and
 descriptions only.
-
-## Performance chart · focus 5 paper book
-
-The `#book` chapter of `/results/` draws the Brainy **Paper Desk** book of the five focus
-products (GOLD, NAS100, WTI, BTCUSD, ETHUSD): KPI tiles, equity / drawdown /
-exposure panes, P&L by asset and the coin-flip baseline. The page reads a static
-snapshot, `data/focus-book.json`, written by
-[tools/export_focus_book.py](tools/export_focus_book.py):
-
-```bash
-# straight from the live Paper Desk (https://brainy.deepbeta.mn; key from .env)
-python tools/export_focus_book.py --url
-
-# or from the local book of record (default ../brainy-deepbeta/reports/paperdesk;
-# needs pandas + pyarrow)
-python tools/export_focus_book.py --reports /path/to/reports/paperdesk
-```
-
-Only the numbers the page shows are exported — no alerts, journals, drivers or
-open-ticket levels.
-
-**Automatic refresh.** The GitHub Pages workflow re-exports the book from the
-live desk on every push and every 3 hours, then deploys. It needs the repository
-secret `BRAINY_API_KEY` (Settings → Secrets and variables → Actions). Without the
-secret, or when the desk is unreachable, the committed snapshot is deployed
-instead, so commit a fresh export now and then as the fallback.
-
-As of 21 Dec 2026 the secret is not set, so every deploy ships the committed snapshot, and the key
-in the local `.env` opens only the calls API and the live chart (the exporters get a 403). Until a
-key that opens the Paper Desk is in place, export from the local book of record (`--reports`).
-
-EUR/USD was in this book for one day (one ticket, 11 Nov 2026). Its loss is part of the totals, so
-the chart lists it as a sixth row and the page says so.
 
 ## Platform section · every desk, every endpoint
 
@@ -290,8 +264,8 @@ Then add `deepbeta.mn` and `www.deepbeta.com` as custom domains.
 ### GitHub Pages (current)
 - Settings → Pages → Source is currently **"Deploy from a branch"** (`main`, `/`): every push publishes
   the repo root as it is, which is why the generated `mn/` and `ko/` pages are committed.
-- [.github/workflows/pages.yml](.github/workflows/pages.yml) also deploys on every push and every 3 hours
-  (it refreshes the paper book when the `BRAINY_API_KEY` secret is set). Both produce the same pages.
+- [.github/workflows/pages.yml](.github/workflows/pages.yml) also deploys on every push.
+  Both produce the same pages.
   Switching the source to "GitHub Actions" would make the workflow the only deployer.
 - `CNAME` contains `www.deepbeta.mn`; the apex `deepbeta.mn` should only have GitHub's four A records
   (185.199.108–111.153) so it redirects to `www` over HTTPS.
@@ -303,13 +277,15 @@ The Brainy platform is linked from the header, the home page's platform band, th
 Brainy's own sign-in form, and keys are issued on request via
 nyam-ochir@deepbeta.mn.
 
-Two Brainy decks open without a sign-in: the **company introduction** (`https://brainy.deepbeta.mn/intro/`)
-and the **partner overview** (`https://brainy.deepbeta.mn/partner/`), each with `?lang=en` or `?lang=mn` (no
-Korean decks, so the Korean pages link the English ones). They are linked from the contact section
-(`cta.intro`, `cta.partner`) and the footer (`foot.intro`, `foot.partner`). The partner deck with licence
-prices stays behind the partner pass: link only `/partner/`, never `/deck/`. The
-investor deck (valuation, round, fund terms) stays behind the sign-in: never link it or copy it here.
-This repo is public and is served as it is: a deck put in any folder here can be downloaded by anyone.
+## Decks and investor information
+
+No deck is linked from the site. The contact section (`req.intro`, `req.partner`, `req.investor`), the investor
+chapter (`inv.cta`) and the Proof page (`record.cta`) each open an e-mail to nyam-ochir@deepbeta.mn with the
+subject and three questions (company, name and role, what they would like to know) filled in. The subject is
+translated, so the whole link sits inside the translated element and is written out in each JSON.
+
+Never link a deck or copy one here: this repo is public and is served as it is, so a file in any folder can be
+downloaded by anyone. Investor terms are given in person, after an NDA.
 
 ## Notes
 
