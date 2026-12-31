@@ -187,6 +187,15 @@ git add mn ko
 Never edit the pages under `mn/` or `ko/` by hand; the next run overwrites them.
 
 - To change or add a translation, edit `i18n/<lang>.json`, not `script.js`.
+- **Mongolian must be exact.** Write what the English line means, in plain sentences, not word for word.
+  A term that is more exact in English stays in English, as in the pitch decks: quant («квант» is
+  *quantum*), backtest, walk-forward, stop-loss, take-profit, Paper Desk, demo, live, Treasury,
+  endpoint, route. The other terms: client «харилцагч», call «дохио», feature «үзүүлэлт», dashboard
+  «самбар», morning brief «өглөөний тойм», engine «систем», models «моделиуд», investor «хөрөнгө
+  оруулагч», shareholder «хувьцаа эзэмшигч», fund management «хөрөнгө
+  оруулалтын сангийн менежмент», e-mail «имэйл».
+  We do not hold assets: «хадгалдаггүй» («кастодиан» is the custodian firm). Have a changed line
+  read by a Mongolian speaker.
 - New translatable text needs a `data-i18n="key"` and an entry in each JSON. A key can be used
   on several pages (the nav, the "keep reading" cards).
 - Use root-absolute paths (`/styles.css`, `/data/…`, `/results/`) in the pages and `script.js`:
