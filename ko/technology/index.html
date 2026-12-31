@@ -105,19 +105,19 @@
 
         <!-- 13 MODELS -->
         <div id="models" class="models" data-rv>
-          <article class="model"><span class="model-n">01</span><h3>UP</h3><p>Directional long-bias classifier. Probabilistic up-move signal across horizons.</p></article>
-          <article class="model"><span class="model-n">02</span><h3>BREAKOUT</h3><p>Range-expansion detector with regime gating and volatility scaling.</p></article>
-          <article class="model"><span class="model-n">03</span><h3>REGRESSION</h3><p>Continuous return forecast — calibrated for portfolio sizing.</p></article>
-          <article class="model"><span class="model-n">04</span><h3>MEAN-REVERT</h3><p>Short-horizon reversion in equities, FX and indexes.</p></article>
-          <article class="model"><span class="model-n">05</span><h3>MOMENTUM</h3><p>Cross-sectional and time-series momentum across universes.</p></article>
-          <article class="model"><span class="model-n">06</span><h3>TREND</h3><p>Persistence model fed by price, volume and macro features.</p></article>
-          <article class="model"><span class="model-n">07</span><h3>VOL-REGIME</h3><p>Volatility state classifier driving leverage and gating.</p></article>
-          <article class="model"><span class="model-n">08</span><h3>NEWS-SENT</h3><p>News &amp; social sentiment encoder for event-driven alpha.</p></article>
-          <article class="model"><span class="model-n">09</span><h3>EARNINGS</h3><p>Pre/post earnings drift with surprise and guidance features.</p></article>
-          <article class="model"><span class="model-n">10</span><h3>MACRO</h3><p>Rates, DXY, credit and liquidity overlay across all assets.</p></article>
-          <article class="model"><span class="model-n">11</span><h3>PAIRS</h3><p>Statistical arbitrage on cointegrated baskets.</p></article>
-          <article class="model"><span class="model-n">12</span><h3>OPTIONS-FLOW</h3><p>Implied-vol &amp; flow signals where derivatives data exists.</p></article>
-          <article class="model model--meta"><span class="model-n">13</span><h3>META-ENSEMBLE</h3><p>Stacking layer that combines the 12 specialists into the production signal.</p><span class="model-tag" data-i18n="models.meta">프로덕션 시그널</span></article>
+          <article class="model"><span class="model-n">01</span><h3>UP</h3><p data-i18n="model.01">Directional long-bias classifier. Probabilistic up-move signal across horizons.</p></article>
+          <article class="model"><span class="model-n">02</span><h3>BREAKOUT</h3><p data-i18n="model.02">Range-expansion detector with regime gating and volatility scaling.</p></article>
+          <article class="model"><span class="model-n">03</span><h3>REGRESSION</h3><p data-i18n="model.03">Continuous return forecast — calibrated for portfolio sizing.</p></article>
+          <article class="model"><span class="model-n">04</span><h3>MEAN-REVERT</h3><p data-i18n="model.04">Short-horizon reversion in equities, FX and indexes.</p></article>
+          <article class="model"><span class="model-n">05</span><h3>MOMENTUM</h3><p data-i18n="model.05">Cross-sectional and time-series momentum across universes.</p></article>
+          <article class="model"><span class="model-n">06</span><h3>TREND</h3><p data-i18n="model.06">Persistence model fed by price, volume and macro features.</p></article>
+          <article class="model"><span class="model-n">07</span><h3>VOL-REGIME</h3><p data-i18n="model.07">Volatility state classifier driving leverage and gating.</p></article>
+          <article class="model"><span class="model-n">08</span><h3>NEWS-SENT</h3><p data-i18n="model.08">News &amp; social sentiment encoder for event-driven alpha.</p></article>
+          <article class="model"><span class="model-n">09</span><h3>EARNINGS</h3><p data-i18n="model.09">Pre/post earnings drift with surprise and guidance features.</p></article>
+          <article class="model"><span class="model-n">10</span><h3>MACRO</h3><p data-i18n="model.10">Rates, DXY, credit and liquidity overlay across all assets.</p></article>
+          <article class="model"><span class="model-n">11</span><h3>PAIRS</h3><p data-i18n="model.11">Statistical arbitrage on cointegrated baskets.</p></article>
+          <article class="model"><span class="model-n">12</span><h3>OPTIONS-FLOW</h3><p data-i18n="model.12">Implied-vol &amp; flow signals where derivatives data exists.</p></article>
+          <article class="model model--meta"><span class="model-n">13</span><h3>META-ENSEMBLE</h3><p data-i18n="model.13">Stacking layer that combines the 12 specialists into the production signal.</p><span class="model-tag" data-i18n="models.meta">프로덕션 시그널</span></article>
         </div>
 
         <!-- MODEL SELECTION · how a model earns its place -->
@@ -155,12 +155,12 @@
             <p class="chap-sub" data-rv data-i18n="features.sub">피처는 주요 파트별로 생성되어 모델이 바(bar)를 보기 전에 융합됩니다.</p>
           </header>
           <div class="feats" data-rv>
-            <div class="feat"><span class="tag">PRICE / VOL</span><h4>Microstructure &amp; technicals</h4><p>Multi-timeframe returns, realized vol, order-flow proxies, gap statistics, range expansion and breadth.</p></div>
-            <div class="feat"><span class="tag">FUNDAMENTALS</span><h4>Company &amp; earnings</h4><p>Earnings surprise, guidance deltas, revisions, valuation z-scores, calendar proximity.</p></div>
-            <div class="feat"><span class="tag">MACRO</span><h4>Economic conditions</h4><p>Rates, curve shape, DXY, credit spreads, liquidity and global risk-on/off regime tags.</p></div>
-            <div class="feat"><span class="tag">NEWS</span><h4>News &amp; events</h4><p>Headline embeddings, event tagging, central-bank calendars, geopolitical shock flags.</p></div>
-            <div class="feat"><span class="tag">SENTIMENT</span><h4>Sentiment &amp; flow</h4><p>News sentiment, social signal, options flow, ETF creations/redemptions where available.</p></div>
-            <div class="feat"><span class="tag">CROSS-ASSET</span><h4>Linkages</h4><p>Cross-asset correlations, lead-lag features and basis between spot / futures / CFD.</p></div>
+            <div class="feat"><span class="tag" data-i18n="feat.1.tag">PRICE / VOL</span><h4 data-i18n="feat.1.h">Microstructure &amp; technicals</h4><p data-i18n="feat.1.p">Multi-timeframe returns, realized vol, order-flow proxies, gap statistics, range expansion and breadth.</p></div>
+            <div class="feat"><span class="tag" data-i18n="feat.2.tag">FUNDAMENTALS</span><h4 data-i18n="feat.2.h">Company &amp; earnings</h4><p data-i18n="feat.2.p">Earnings surprise, guidance deltas, revisions, valuation z-scores, calendar proximity.</p></div>
+            <div class="feat"><span class="tag" data-i18n="feat.3.tag">MACRO</span><h4 data-i18n="feat.3.h">Economic conditions</h4><p data-i18n="feat.3.p">Rates, curve shape, DXY, credit spreads, liquidity and global risk-on/off regime tags.</p></div>
+            <div class="feat"><span class="tag" data-i18n="feat.4.tag">NEWS</span><h4 data-i18n="feat.4.h">News &amp; events</h4><p data-i18n="feat.4.p">Headline embeddings, event tagging, central-bank calendars, geopolitical shock flags.</p></div>
+            <div class="feat"><span class="tag" data-i18n="feat.5.tag">SENTIMENT</span><h4 data-i18n="feat.5.h">Sentiment &amp; flow</h4><p data-i18n="feat.5.p">News sentiment, social signal, options flow, ETF creations/redemptions where available.</p></div>
+            <div class="feat"><span class="tag" data-i18n="feat.6.tag">CROSS-ASSET</span><h4 data-i18n="feat.6.h">Linkages</h4><p data-i18n="feat.6.p">Cross-asset correlations, lead-lag features and basis between spot / futures / CFD.</p></div>
           </div>
         </div>
 
@@ -172,14 +172,14 @@
           </header>
           <div class="coverage">
             <div class="markets" data-rv>
-              <div class="market"><h4 data-i18n="assets.us">미국 주식</h4><p>S&amp;P 500 and NASDAQ constituents · ETFs · sectors · top indexes.</p></div>
-              <div class="market"><h4 data-i18n="assets.apac">아시아·태평양</h4><p>KRX (Korea), JPX (Japan — TSE / OSE), HKEX (Hong Kong) — equities &amp; indexes.</p></div>
-              <div class="market"><h4>London (LSE)</h4><p>FTSE products, ETPs and listed structured instruments.</p></div>
-              <div class="market"><h4 data-i18n="assets.idx">지수 & 선물</h4><p>SPX, NDX, DXY, FTSE, Nikkei, HSI, KOSPI — index futures and CFDs.</p></div>
-              <div class="market"><h4 data-i18n="assets.cmd">원자재</h4><p>Energy, metals and agriculturals — futures &amp; CFD instruments.</p></div>
-              <div class="market"><h4>FX</h4><p>Majors and crosses — G10 plus selected EM pairs.</p></div>
-              <div class="market"><h4 data-i18n="assets.crypto">주요 암호화폐</h4><p>BTC, ETH and top liquid pairs — spot and perpetuals.</p></div>
-              <div class="market"><h4>Leveraged &amp; CFDs</h4><p>Leveraged equity products and contracts-for-difference where licensed.</p></div>
+              <div class="market"><h4 data-i18n="assets.us">미국 주식</h4><p data-i18n="assets.us.p">S&amp;P 500 and NASDAQ constituents · ETFs · sectors · top indexes.</p></div>
+              <div class="market"><h4 data-i18n="assets.apac">아시아·태평양</h4><p data-i18n="assets.apac.p">KRX (Korea), JPX (Japan — TSE / OSE), HKEX (Hong Kong) — equities &amp; indexes.</p></div>
+              <div class="market"><h4 data-i18n="assets.lse.h">London (LSE)</h4><p data-i18n="assets.lse.p">FTSE products, ETPs and listed structured instruments.</p></div>
+              <div class="market"><h4 data-i18n="assets.idx">지수 & 선물</h4><p data-i18n="assets.idx.p">SPX, NDX, DXY, FTSE, Nikkei, HSI, KOSPI — index futures and CFDs.</p></div>
+              <div class="market"><h4 data-i18n="assets.cmd">원자재</h4><p data-i18n="assets.cmd.p">Energy, metals and agriculturals — futures &amp; CFD instruments.</p></div>
+              <div class="market"><h4 data-i18n="assets.fx.h">FX</h4><p data-i18n="assets.fx.p">Majors and crosses — G10 plus selected EM pairs.</p></div>
+              <div class="market"><h4 data-i18n="assets.crypto">주요 암호화폐</h4><p data-i18n="assets.crypto.p">BTC, ETH and top liquid pairs — spot and perpetuals.</p></div>
+              <div class="market"><h4 data-i18n="assets.lev.h">Leveraged &amp; CFDs</h4><p data-i18n="assets.lev.p">Leveraged equity products and contracts-for-difference where licensed.</p></div>
             </div>
 
             <!-- session clocks: local time and regular-hours state, computed in the browser by script.js -->
@@ -279,15 +279,15 @@
             </div>
             <div class="flow">
               <span class="label" data-i18n="flows.news">뉴스 및 검색</span>
-              <ul class="chips"><li>27 RSS feeds</li><li>FMP News</li><li>Google News</li><li>Economic calendar</li></ul>
+              <ul class="chips"><li data-i18n="chip.rss">27 RSS feeds</li><li>FMP News</li><li>Google News</li><li data-i18n="chip.calendar">Economic calendar</li></ul>
             </div>
             <div class="flow">
               <span class="label" data-i18n="flows.models">모델 라이브러리</span>
-              <ul class="chips"><li>LightGBM</li><li>Logistic regression</li><li>Extra-Trees</li><li>XGBoost</li><li>CatBoost</li><li>HistGB</li><li>Random Forest</li><li>DNN</li><li>RNN · LSTM · GRU</li><li>CNN · TCN</li><li>Transformer</li><li>ROCKET</li><li>TS Forest</li><li>KNN-DTW</li><li>Chronos-Bolt</li><li>FinBERT</li><li>Claude</li><li>HAR volatility</li></ul>
+              <ul class="chips"><li>LightGBM</li><li data-i18n="chip.logreg">Logistic regression</li><li>Extra-Trees</li><li>XGBoost</li><li>CatBoost</li><li>HistGB</li><li>Random Forest</li><li>DNN</li><li>RNN · LSTM · GRU</li><li>CNN · TCN</li><li>Transformer</li><li>ROCKET</li><li>TS Forest</li><li>KNN-DTW</li><li>Chronos-Bolt</li><li>FinBERT</li><li>Claude</li><li>HAR volatility</li></ul>
             </div>
             <div class="flow">
               <span class="label" data-i18n="flows.orders">브로커 및 거래소</span>
-              <ul class="chips"><li>CFD broker</li><li>MetaTrader 5</li><li>Bybit</li><li>Capital.com</li></ul>
+              <ul class="chips"><li data-i18n="chip.cfd">CFD broker</li><li>MetaTrader 5</li><li>Bybit</li><li>Capital.com</li></ul>
               <p class="flow-note" data-i18n="flows.note">이 네 곳에 대한 주문 라우팅이 구축되어 있습니다. Binance와 Deribit은 데이터 용도로만 사용합니다.</p>
             </div>
           </div>
@@ -301,38 +301,38 @@
         <ol class="pipe" data-pipe>
           <li class="pipe-step">
             <span class="pipe-n">01</span>
-            <h3>Data &amp; Feature layer</h3>
-            <p>Tick / bar / fundamentals / macro / news ingest → versioned feature store with point-in-time correctness.</p>
+            <h3 data-i18n="layer.1.h">Data &amp; Feature layer</h3>
+            <p data-i18n="layer.1.p">Tick / bar / fundamentals / macro / news ingest → versioned feature store with point-in-time correctness.</p>
           </li>
           <li class="pipe-step">
             <span class="pipe-n">02</span>
-            <h3>13 ML models</h3>
-            <p>Specialists trained per family, walk-forward and purged-CV validated.</p>
+            <h3 data-i18n="layer.2.h">13 ML models</h3>
+            <p data-i18n="layer.2.p">Specialists trained per family, walk-forward and purged-CV validated.</p>
           </li>
           <li class="pipe-step">
             <span class="pipe-n">03</span>
-            <h3>Decision-making layer</h3>
-            <p>Ensembling, regime gating, signal calibration and conviction scoring.</p>
+            <h3 data-i18n="layer.3.h">Decision-making layer</h3>
+            <p data-i18n="layer.3.p">Ensembling, regime gating, signal calibration and conviction scoring.</p>
           </li>
           <li class="pipe-step">
             <span class="pipe-n">04</span>
-            <h3>Strategy layer</h3>
-            <p>Horizon, sizing, holding-period and universe rules — per-asset and portfolio.</p>
+            <h3 data-i18n="layer.4.h">Strategy layer</h3>
+            <p data-i18n="layer.4.p">Horizon, sizing, holding-period and universe rules — per-asset and portfolio.</p>
           </li>
           <li class="pipe-step">
             <span class="pipe-n">05</span>
-            <h3>Risk management</h3>
-            <p>Organization-specific constrained RM (mandate / exposure / liquidity caps) plus standard RM (VaR, drawdown, vol-target, correlation, stress).</p>
+            <h3 data-i18n="layer.5.h">Risk management</h3>
+            <p data-i18n="layer.5.p">Organization-specific constrained RM (mandate / exposure / liquidity caps) plus standard RM (VaR, drawdown, vol-target, correlation, stress).</p>
           </li>
           <li class="pipe-step">
             <span class="pipe-n">06</span>
-            <h3>Execution layer</h3>
-            <p>SOTA execution with adaptive scheduling, slippage modeling, smart routing and venue selection.</p>
+            <h3 data-i18n="layer.6.h">Execution layer</h3>
+            <p data-i18n="layer.6.p">SOTA execution with adaptive scheduling, slippage modeling, smart routing and venue selection.</p>
           </li>
           <li class="pipe-step">
             <span class="pipe-n">07</span>
-            <h3>Mitigation &amp; monitoring</h3>
-            <p>Live drift detection, kill-switches, circuit breakers and post-trade attribution.</p>
+            <h3 data-i18n="layer.7.h">Mitigation &amp; monitoring</h3>
+            <p data-i18n="layer.7.p">Live drift detection, kill-switches, circuit breakers and post-trade attribution.</p>
           </li>
         </ol>
       </div>

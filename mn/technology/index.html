@@ -105,19 +105,19 @@
 
         <!-- 13 MODELS -->
         <div id="models" class="models" data-rv>
-          <article class="model"><span class="model-n">01</span><h3>UP</h3><p>Directional long-bias classifier. Probabilistic up-move signal across horizons.</p></article>
-          <article class="model"><span class="model-n">02</span><h3>BREAKOUT</h3><p>Range-expansion detector with regime gating and volatility scaling.</p></article>
-          <article class="model"><span class="model-n">03</span><h3>REGRESSION</h3><p>Continuous return forecast — calibrated for portfolio sizing.</p></article>
-          <article class="model"><span class="model-n">04</span><h3>MEAN-REVERT</h3><p>Short-horizon reversion in equities, FX and indexes.</p></article>
-          <article class="model"><span class="model-n">05</span><h3>MOMENTUM</h3><p>Cross-sectional and time-series momentum across universes.</p></article>
-          <article class="model"><span class="model-n">06</span><h3>TREND</h3><p>Persistence model fed by price, volume and macro features.</p></article>
-          <article class="model"><span class="model-n">07</span><h3>VOL-REGIME</h3><p>Volatility state classifier driving leverage and gating.</p></article>
-          <article class="model"><span class="model-n">08</span><h3>NEWS-SENT</h3><p>News &amp; social sentiment encoder for event-driven alpha.</p></article>
-          <article class="model"><span class="model-n">09</span><h3>EARNINGS</h3><p>Pre/post earnings drift with surprise and guidance features.</p></article>
-          <article class="model"><span class="model-n">10</span><h3>MACRO</h3><p>Rates, DXY, credit and liquidity overlay across all assets.</p></article>
-          <article class="model"><span class="model-n">11</span><h3>PAIRS</h3><p>Statistical arbitrage on cointegrated baskets.</p></article>
-          <article class="model"><span class="model-n">12</span><h3>OPTIONS-FLOW</h3><p>Implied-vol &amp; flow signals where derivatives data exists.</p></article>
-          <article class="model model--meta"><span class="model-n">13</span><h3>META-ENSEMBLE</h3><p>Stacking layer that combines the 12 specialists into the production signal.</p><span class="model-tag" data-i18n="models.meta">Эцсийн дохио</span></article>
+          <article class="model"><span class="model-n">01</span><h3>UP</h3><p data-i18n="model.01">Өсөх хөдөлгөөнийг таних ангилагч (classifier). Хугацаа бүрд үнэ өсөх магадлалыг гаргана.</p></article>
+          <article class="model"><span class="model-n">02</span><h3>BREAKOUT</h3><p data-i18n="model.02">Үнэ хүрээнээсээ гарч, хүрээ нь тэлэхийг илрүүлнэ. Зах зээлийн төлөвөөр (regime) шүүж, хэлбэлзэлд нь тохируулна.</p></article>
+          <article class="model"><span class="model-n">03</span><h3>REGRESSION</h3><p data-i18n="model.03">Өгөөжийн хэмжээг тоогоор таамаглана. Багц дахь позицын хэмжээг тогтооход зориулж тохируулсан.</p></article>
+          <article class="model"><span class="model-n">04</span><h3>MEAN-REVERT</h3><p data-i18n="model.04">Хувьцаа, валют, индексийн үнэ богино хугацаанд дундаж руугаа буцахыг таамаглана.</p></article>
+          <article class="model"><span class="model-n">05</span><h3>MOMENTUM</h3><p data-i18n="model.05">Үнийн эрчийг (momentum) хөрөнгүүдийн хооронд болон цаг хугацааны дагуу хэмжинэ.</p></article>
+          <article class="model"><span class="model-n">06</span><h3>TREND</h3><p data-i18n="model.06">Чиг хандлага үргэлжлэх эсэхийг үнэ, арилжааны хэмжээ, макро үзүүлэлтээр тооцно.</p></article>
+          <article class="model"><span class="model-n">07</span><h3>VOL-REGIME</h3><p data-i18n="model.07">Хэлбэлзлийн төлөвийг тодорхойлно. Хөшүүрэг (leverage), дохионы шүүлтүүрийг үүгээр удирдана.</p></article>
+          <article class="model"><span class="model-n">08</span><h3>NEWS-SENT</h3><p data-i18n="model.08">Мэдээ, олон нийтийн сүлжээний хандлагыг тоон хэлбэрт оруулж, үйл явдлаас үүсэх илүү өгөөжийг (alpha) хайна.</p></article>
+          <article class="model"><span class="model-n">09</span><h3>EARNINGS</h3><p data-i18n="model.09">Компани санхүүгийн үр дүнгээ зарлахын өмнөх, дараах үнийн хөдөлгөөн. Хүлээлтээс зөрсөн дүн, компанийн өөрийн таамаглалыг (guidance) ашиглана.</p></article>
+          <article class="model"><span class="model-n">10</span><h3>MACRO</h3><p data-i18n="model.10">Хүү, долларын индекс (DXY), зээлийн зах зээл, хөрвөх чадварын нөлөөг бүх хөрөнгөд тооцно.</p></article>
+          <article class="model"><span class="model-n">11</span><h3>PAIRS</h3><p data-i18n="model.11">Урт хугацаанд тогтвортой хамааралтай (cointegrated) хөрөнгийн багцаар хийх статистик арбитраж.</p></article>
+          <article class="model"><span class="model-n">12</span><h3>OPTIONS-FLOW</h3><p data-i18n="model.12">Опционы үнэд агуулагдах хэлбэлзэл (implied volatility), опционы урсгалаас дохио гаргана. Деривативын өгөгдөлтэй хөрөнгөд ажиллана.</p></article>
+          <article class="model model--meta"><span class="model-n">13</span><h3>META-ENSEMBLE</h3><p data-i18n="model.13">Төрөлжсөн 12 моделийн үр дүнг нэгтгэж, эцсийн дохиог гаргадаг давхарга (stacking).</p><span class="model-tag" data-i18n="models.meta">Эцсийн дохио</span></article>
         </div>
 
         <!-- MODEL SELECTION · how a model earns its place -->
@@ -155,12 +155,12 @@
             <p class="chap-sub" data-rv data-i18n="features.sub">Үзүүлэлтүүдийг бүлэг бүлгээр нь тооцож, модельд өгөхөөс өмнө нэгтгэдэг.</p>
           </header>
           <div class="feats" data-rv>
-            <div class="feat"><span class="tag">PRICE / VOL</span><h4>Microstructure &amp; technicals</h4><p>Multi-timeframe returns, realized vol, order-flow proxies, gap statistics, range expansion and breadth.</p></div>
-            <div class="feat"><span class="tag">FUNDAMENTALS</span><h4>Company &amp; earnings</h4><p>Earnings surprise, guidance deltas, revisions, valuation z-scores, calendar proximity.</p></div>
-            <div class="feat"><span class="tag">MACRO</span><h4>Economic conditions</h4><p>Rates, curve shape, DXY, credit spreads, liquidity and global risk-on/off regime tags.</p></div>
-            <div class="feat"><span class="tag">NEWS</span><h4>News &amp; events</h4><p>Headline embeddings, event tagging, central-bank calendars, geopolitical shock flags.</p></div>
-            <div class="feat"><span class="tag">SENTIMENT</span><h4>Sentiment &amp; flow</h4><p>News sentiment, social signal, options flow, ETF creations/redemptions where available.</p></div>
-            <div class="feat"><span class="tag">CROSS-ASSET</span><h4>Linkages</h4><p>Cross-asset correlations, lead-lag features and basis between spot / futures / CFD.</p></div>
+            <div class="feat"><span class="tag" data-i18n="feat.1.tag">ҮНЭ / ХЭЛБЭЛЗЭЛ</span><h4 data-i18n="feat.1.h">Бичил бүтэц, техникийн индикатор</h4><p data-i18n="feat.1.p">Олон хугацааны өгөөж, бодит хэлбэлзэл (realized volatility), захиалгын урсгалыг төлөөлөх үзүүлэлт, үнийн үсрэлтийн статистик, үнийн хүрээний тэлэлт, зах зээлийн оролцооны хүрээ (breadth).</p></div>
+            <div class="feat"><span class="tag" data-i18n="feat.2.tag">СУУРЬ ҮЗҮҮЛЭЛТ</span><h4 data-i18n="feat.2.h">Компани, санхүүгийн үр дүн</h4><p data-i18n="feat.2.p">Хүлээлтээс зөрсөн ашиг, компанийн таамаглалын өөрчлөлт, шинжээчдийн таамаглалын шинэчлэлт, үнэлгээний z-score, үр дүн зарлах өдөр хүртэлх хугацаа.</p></div>
+            <div class="feat"><span class="tag" data-i18n="feat.3.tag">МАКРО</span><h4 data-i18n="feat.3.h">Эдийн засгийн нөхцөл</h4><p data-i18n="feat.3.p">Хүү, өгөөжийн муруйн хэлбэр, DXY, зээлийн спред, хөрвөх чадвар, дэлхийн зах зээлийн эрсдэл хүлээх төлөв (risk-on / risk-off).</p></div>
+            <div class="feat"><span class="tag" data-i18n="feat.4.tag">МЭДЭЭ</span><h4 data-i18n="feat.4.h">Мэдээ, үйл явдал</h4><p data-i18n="feat.4.p">Мэдээний гарчгийн embedding, үйл явдлын ангилал, төв банкны хуанли, геополитикийн цочролын тэмдэглэгээ.</p></div>
+            <div class="feat"><span class="tag" data-i18n="feat.5.tag">ХАНДЛАГА</span><h4 data-i18n="feat.5.h">Хандлага, хөрөнгийн урсгал</h4><p data-i18n="feat.5.p">Мэдээний өнгө аяс, олон нийтийн сүлжээний дохио, опционы урсгал, өгөгдөл байгаа бол ETF-ийн нэгж эрхийн гаргалт, эргүүлэн авалт.</p></div>
+            <div class="feat"><span class="tag" data-i18n="feat.6.tag">ХӨРӨНГӨ ХООРОНДЫН</span><h4 data-i18n="feat.6.h">Харилцан хамаарал</h4><p data-i18n="feat.6.p">Хөрөнгө хоорондын корреляц, түрүүлж, хоцорч хөдлөх хамаарал (lead-lag), мөн спот, фьючерс, CFD хоорондын үнийн зөрүү (basis).</p></div>
           </div>
         </div>
 
@@ -172,14 +172,14 @@
           </header>
           <div class="coverage">
             <div class="markets" data-rv>
-              <div class="market"><h4 data-i18n="assets.us">АНУ-ын хувьцаа</h4><p>S&amp;P 500 and NASDAQ constituents · ETFs · sectors · top indexes.</p></div>
-              <div class="market"><h4 data-i18n="assets.apac">Ази, Номхон далайн бүс</h4><p>KRX (Korea), JPX (Japan — TSE / OSE), HKEX (Hong Kong) — equities &amp; indexes.</p></div>
-              <div class="market"><h4>London (LSE)</h4><p>FTSE products, ETPs and listed structured instruments.</p></div>
-              <div class="market"><h4 data-i18n="assets.idx">Индекс, фьючерс</h4><p>SPX, NDX, DXY, FTSE, Nikkei, HSI, KOSPI — index futures and CFDs.</p></div>
-              <div class="market"><h4 data-i18n="assets.cmd">Түүхий эд</h4><p>Energy, metals and agriculturals — futures &amp; CFD instruments.</p></div>
-              <div class="market"><h4>FX</h4><p>Majors and crosses — G10 plus selected EM pairs.</p></div>
-              <div class="market"><h4 data-i18n="assets.crypto">Гол криптовалют</h4><p>BTC, ETH and top liquid pairs — spot and perpetuals.</p></div>
-              <div class="market"><h4>Leveraged &amp; CFDs</h4><p>Leveraged equity products and contracts-for-difference where licensed.</p></div>
+              <div class="market"><h4 data-i18n="assets.us">АНУ-ын хувьцаа</h4><p data-i18n="assets.us.p">S&amp;P 500, NASDAQ индекст багтсан хувьцаа · ETF · салбарууд · гол индексүүд.</p></div>
+              <div class="market"><h4 data-i18n="assets.apac">Ази, Номхон далайн бүс</h4><p data-i18n="assets.apac.p">KRX (Солонгос), JPX (Япон: TSE, OSE), HKEX (Хонконг). Хувьцаа, индекс.</p></div>
+              <div class="market"><h4 data-i18n="assets.lse.h">Лондон (LSE)</h4><p data-i18n="assets.lse.p">FTSE-ийн бүтээгдэхүүн, ETP, биржид бүртгэлтэй бүтэцлэгдсэн санхүүгийн хэрэгсэл.</p></div>
+              <div class="market"><h4 data-i18n="assets.idx">Индекс, фьючерс</h4><p data-i18n="assets.idx.p">SPX, NDX, DXY, FTSE, Nikkei, HSI, KOSPI. Индексийн фьючерс, CFD.</p></div>
+              <div class="market"><h4 data-i18n="assets.cmd">Түүхий эд</h4><p data-i18n="assets.cmd.p">Эрчим хүч, металл, хөдөө аж ахуйн бүтээгдэхүүн. Фьючерс, CFD.</p></div>
+              <div class="market"><h4 data-i18n="assets.fx.h">Валют (FX)</h4><p data-i18n="assets.fx.p">Гол болон солбисон хослол. G10, мөн хөгжиж буй орнуудын зарим валют.</p></div>
+              <div class="market"><h4 data-i18n="assets.crypto">Гол криптовалют</h4><p data-i18n="assets.crypto.p">BTC, ETH, хөрвөх чадвар өндөртэй бусад хослол. Спот, хугацаагүй фьючерс (perpetual).</p></div>
+              <div class="market"><h4 data-i18n="assets.lev.h">Хөшүүрэгтэй бүтээгдэхүүн, CFD</h4><p data-i18n="assets.lev.p">Хувьцааны хөшүүрэгтэй бүтээгдэхүүн, үнийн зөрүүгийн гэрээ (CFD). Зөвхөн тусгай зөвшөөрөлтэй тохиолдолд.</p></div>
             </div>
 
             <!-- session clocks: local time and regular-hours state, computed in the browser by script.js -->
@@ -279,15 +279,15 @@
             </div>
             <div class="flow">
               <span class="label" data-i18n="flows.news">Мэдээ, хайлт</span>
-              <ul class="chips"><li>27 RSS feeds</li><li>FMP News</li><li>Google News</li><li>Economic calendar</li></ul>
+              <ul class="chips"><li data-i18n="chip.rss">27 RSS суваг</li><li>FMP News</li><li>Google News</li><li data-i18n="chip.calendar">Эдийн засгийн хуанли</li></ul>
             </div>
             <div class="flow">
               <span class="label" data-i18n="flows.models">Моделийн сан</span>
-              <ul class="chips"><li>LightGBM</li><li>Logistic regression</li><li>Extra-Trees</li><li>XGBoost</li><li>CatBoost</li><li>HistGB</li><li>Random Forest</li><li>DNN</li><li>RNN · LSTM · GRU</li><li>CNN · TCN</li><li>Transformer</li><li>ROCKET</li><li>TS Forest</li><li>KNN-DTW</li><li>Chronos-Bolt</li><li>FinBERT</li><li>Claude</li><li>HAR volatility</li></ul>
+              <ul class="chips"><li>LightGBM</li><li data-i18n="chip.logreg">Логистик регресс</li><li>Extra-Trees</li><li>XGBoost</li><li>CatBoost</li><li>HistGB</li><li>Random Forest</li><li>DNN</li><li>RNN · LSTM · GRU</li><li>CNN · TCN</li><li>Transformer</li><li>ROCKET</li><li>TS Forest</li><li>KNN-DTW</li><li>Chronos-Bolt</li><li>FinBERT</li><li>Claude</li><li>HAR volatility</li></ul>
             </div>
             <div class="flow">
               <span class="label" data-i18n="flows.orders">Брокер, бирж</span>
-              <ul class="chips"><li>CFD broker</li><li>MetaTrader 5</li><li>Bybit</li><li>Capital.com</li></ul>
+              <ul class="chips"><li data-i18n="chip.cfd">CFD брокер</li><li>MetaTrader 5</li><li>Bybit</li><li>Capital.com</li></ul>
               <p class="flow-note" data-i18n="flows.note">Захиалга илгээх холболт эдгээр дөрөвт бэлэн. Binance, Deribit-ээс зөвхөн өгөгдөл авдаг.</p>
             </div>
           </div>
@@ -301,38 +301,38 @@
         <ol class="pipe" data-pipe>
           <li class="pipe-step">
             <span class="pipe-n">01</span>
-            <h3>Data &amp; Feature layer</h3>
-            <p>Tick / bar / fundamentals / macro / news ingest → versioned feature store with point-in-time correctness.</p>
+            <h3 data-i18n="layer.1.h">Өгөгдөл, үзүүлэлтийн давхарга</h3>
+            <p data-i18n="layer.1.p">Tick, bar, компанийн суурь үзүүлэлт, макро өгөгдөл, мэдээг цуглуулж, үзүүлэлтийн санд хувилбартай нь хадгална. Өгөгдлийг зөвхөн тухайн үед мэдэгдэж байсан хэлбэрээр нь ашиглана (point-in-time).</p>
           </li>
           <li class="pipe-step">
             <span class="pipe-n">02</span>
-            <h3>13 ML models</h3>
-            <p>Specialists trained per family, walk-forward and purged-CV validated.</p>
+            <h3 data-i18n="layer.2.h">13 ML модель</h3>
+            <p data-i18n="layer.2.p">Төрөл бүрийн моделийг тусад нь сургаж, walk-forward, purged CV аргаар шалгана.</p>
           </li>
           <li class="pipe-step">
             <span class="pipe-n">03</span>
-            <h3>Decision-making layer</h3>
-            <p>Ensembling, regime gating, signal calibration and conviction scoring.</p>
+            <h3 data-i18n="layer.3.h">Шийдвэр гаргах давхарга</h3>
+            <p data-i18n="layer.3.p">Моделиудыг нэгтгэж, зах зээлийн төлөвөөр шүүж, дохионы магадлалыг тохируулж, итгэлийн түвшинг нь үнэлнэ.</p>
           </li>
           <li class="pipe-step">
             <span class="pipe-n">04</span>
-            <h3>Strategy layer</h3>
-            <p>Horizon, sizing, holding-period and universe rules — per-asset and portfolio.</p>
+            <h3 data-i18n="layer.4.h">Стратегийн давхарга</h3>
+            <p data-i18n="layer.4.p">Таамаглах хугацаа, позицын хэмжээ, позиц барих хугацаа, хөрөнгө сонгох дүрэм. Хөрөнгө бүрд болон нийт багцад.</p>
           </li>
           <li class="pipe-step">
             <span class="pipe-n">05</span>
-            <h3>Risk management</h3>
-            <p>Organization-specific constrained RM (mandate / exposure / liquidity caps) plus standard RM (VaR, drawdown, vol-target, correlation, stress).</p>
+            <h3 data-i18n="layer.5.h">Эрсдэлийн удирдлага</h3>
+            <p data-i18n="layer.5.p">Байгууллага бүрийн өөрийн хязгаар (mandate, exposure, хөрвөх чадвар) болон стандарт хяналт (VaR, drawdown, зорилтот хэлбэлзэл, корреляц, стресс тест).</p>
           </li>
           <li class="pipe-step">
             <span class="pipe-n">06</span>
-            <h3>Execution layer</h3>
-            <p>SOTA execution with adaptive scheduling, slippage modeling, smart routing and venue selection.</p>
+            <h3 data-i18n="layer.6.h">Захиалга гүйцэтгэх давхарга</h3>
+            <p data-i18n="layer.6.p">Орчин үеийн шилдэг аргаар: захиалгын цагийг нөхцөлд тааруулж, үнийн гулсалтыг (slippage) тооцож, захиалгын зам, арилжааны талбарыг сонгоно.</p>
           </li>
           <li class="pipe-step">
             <span class="pipe-n">07</span>
-            <h3>Mitigation &amp; monitoring</h3>
-            <p>Live drift detection, kill-switches, circuit breakers and post-trade attribution.</p>
+            <h3 data-i18n="layer.7.h">Хамгаалалт, хяналт</h3>
+            <p data-i18n="layer.7.p">Моделийн хазайлтыг (drift) бодит цагт илрүүлэх, яаралтай зогсоох товч (kill switch), автомат таслуур (circuit breaker), арилжааны дараах үр дүнгийн задаргаа.</p>
           </li>
         </ol>
       </div>
