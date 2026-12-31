@@ -850,7 +850,7 @@ html:not(.js) .pipe-step p { color: var(--mute); }
   width: 100%; background: var(--ink); border: 1px solid var(--line-2); border-radius: 2px;
   color: var(--paper); font: 12.5px var(--mono); padding: 8px 10px;
 }
-.ep select { width: auto; }
+.ep select { width: auto; max-width: 100%; }
 .ep-count { margin-left: auto; }
 
 .ep-g { border-top: 1px solid var(--line); }
