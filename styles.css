@@ -527,6 +527,7 @@ a.logo-plate:hover::after, a.logo-plate:focus-visible::after { opacity: 1; trans
 }
 .pf-band h3 { margin: 16px 0 10px; max-width: 26ch; font: 700 clamp(22px, 2.4vw, 34px)/1.12 var(--display); letter-spacing: -0.02em; }
 .pf-band p { max-width: 62ch; color: var(--mute); font-size: 15.5px; line-height: 1.55; }
+.pf-band p + p { margin-top: 10px; }
 .pf-band-ctas { display: flex; flex-direction: column; align-items: stretch; gap: 10px; }
 .pf-band-ctas .btn { justify-content: space-between; }
 .pf-band-ctas > span { display: grid; }   /* a translated button (its mail subject differs per language) sits in a span */

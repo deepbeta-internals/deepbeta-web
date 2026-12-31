@@ -36,8 +36,10 @@ whether a visitor deciding to talk to us needs it, or whether it belongs on a de
 2. **Introduce, don't report.** Technical facts (markets, agents, the daily run, how a model is tested) are
    fine. Performance figures are not published: see *Track record*.
 3. **Decks go out by e-mail.** No page links a deck: see *Decks and investor information*.
-4. **We are looking for investors**, and `#investors` says it with the technology. No valuation, round, terms
-   or expected return on the site.
+4. **We are looking for investors**, and `#investors` says it with the technology. An investor buys equity and
+   becomes a shareholder of Deep Beta Technology LLC. It is not fund management: that is done with our partner
+   firms (unnamed here, see *Partner* below), so never write that we manage an investor's money. No valuation,
+   round, terms or expected return on the site.
 
 Each page is told as numbered chapters. A chapter is a `<section data-chapter="NN">` with a
 `.chap-tag` (number + name) and a headline.
@@ -52,7 +54,7 @@ Each page is told as numbered chapters. A chapter is a `<section data-chapter="N
 | 02 | `#services` | The three practices, with partners and showcases |
 | 03 | `#approach` | The daily run in six plain steps, and the platform band (links to /technology/, /platform/) |
 | 04 | `#difference` | A desk by hand and with DeepBeta (from the pitch deck), a link to /results/ |
-| 05 | `#investors` | We are looking for investors: the technology in three facts, a request by e-mail |
+| 05 | `#investors` | We are looking for investors: the technology in three facts, an investor is an owner of the company (not fund management), a request by e-mail |
 | 06 | `#founder` | The founder and the founder's former collaborations (`#partners`) |
 | 07 | `#contact` | Contact, and three requests by e-mail: company introduction, partner overview, investor information |
 
